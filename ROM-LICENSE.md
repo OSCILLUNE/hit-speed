@@ -9,4 +9,4 @@ To the extent OSCILLUNE owns the relevant rights, OSCILLUNE permits anyone to do
 
 All other rights are reserved, including commercial sale, modifications, and separate reuse of the graphics, audio, characters, branding or source code. Third-party rights and licenses remain unaffected.
 
-OSCILLUNE approved these terms on 2026-12-22 at 19:18:47 CET. This approval does not grant access to this private repository, mark the game as publicly released, or replace checks on any third-party materials.
+OSCILLUNE approved these terms on 2026-12-22 at 19:18:47 CET. This permission does not replace checks on any third-party materials.
