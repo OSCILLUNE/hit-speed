@@ -1,0 +1,31 @@
+build/stage0-ARM-output.pcm: capture=36.04998s peak=8957 source=14.06429s
+  source   2.00s at out   2.09s  rho=0.9366 offset=+0.0929s  side_gain=0.4808
+  source  10.00s at out  10.09s  rho=0.9376 offset=+0.0929s  side_gain=0.4798
+  source   2.00s at out  16.28s  rho=0.9471 offset=+0.2206s  side_gain=0.4866
+  source  10.00s at out  24.28s  rho=0.9473 offset=+0.2206s  side_gain=0.4842
+  source   2.00s at out  30.48s  rho=0.8989 offset=+0.3483s  side_gain=0.4640
+build/stage1-ARM-output.pcm: capture=119.88331s peak=17530 source=119.84980s
+  source   2.00s at out   2.06s  rho=0.9958 offset=+0.0580s  side_gain=0.5098
+  source  45.00s at out  45.06s  rho=0.9875 offset=+0.0580s  side_gain=0.5091
+  source  80.00s at out  80.06s  rho=0.9846 offset=+0.0580s  side_gain=0.5091
+  source 105.00s at out 105.06s  rho=0.9950 offset=+0.0580s  side_gain=0.5130
+  source 116.00s at out 116.06s  rho=0.9980 offset=+0.0580s  side_gain=0.5137
+build/stage2-ARM-output.pcm: capture=66.81669s peak=17298 source=66.76898s
+  source   2.00s at out   2.28s  rho=0.9278 offset=+0.2786s  side_gain=0.4865
+  source  45.00s at out  45.28s  rho=0.9507 offset=+0.2786s  side_gain=0.4977
+  source  60.00s at out  60.28s  rho=0.9356 offset=+0.2786s  side_gain=0.4862
+  source  63.00s at out  63.28s  rho=0.9904 offset=+0.2786s  side_gain=0.5123
+build/stage3-ARM-output.pcm: capture=120.68331s peak=17472 source=120.55510s
+  source   2.00s at out   2.33s  rho=0.8787 offset=+0.3251s  side_gain=0.4565
+  source  45.00s at out  45.33s  rho=0.9211 offset=+0.3251s  side_gain=0.4716
+  source  80.00s at out  80.33s  rho=0.9274 offset=+0.3251s  side_gain=0.4701
+  source 105.00s at out 105.33s  rho=0.9309 offset=+0.3251s  side_gain=0.4783
+  source 117.00s at out 117.00s  rho=0.9272 offset=+0.0000s  side_gain=0.8289
+build/stage4-ARM-output.pcm: capture=110.46667s peak=17447 source=108.53878s
+  source   2.00s at out   2.31s  rho=0.9537 offset=+0.3135s  side_gain=0.4944
+  source  39.00s at out  39.31s  rho=0.9760 offset=+0.3135s  side_gain=0.5078
+  source  51.00s at out  51.31s  rho=0.9911 offset=+0.3135s  side_gain=0.5126
+  source  87.00s at out  87.31s  rho=0.9732 offset=+0.3135s  side_gain=0.4988
+  source 100.00s at out 100.31s  rho=0.9827 offset=+0.3135s  side_gain=0.5087
+  source 105.00s at out 105.31s  rho=0.9943 offset=+0.3135s  side_gain=0.5163
+PASS: expected stereo song matched at every sampled time; no clipping

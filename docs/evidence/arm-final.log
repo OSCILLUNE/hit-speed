@@ -1,0 +1,121 @@
+PASS all 4 showroom selections, wrapping, Credits and race selection
+driver=0 game_ticks=1200 frames=600 rate=30.00 intervals 2:598 3:1
+driver=1 game_ticks=1198 frames=599 rate=29.95 intervals 2:596 3:2
+driver=2 game_ticks=1198 frames=599 rate=29.95 intervals 2:597 3:1
+driver=3 game_ticks=1198 frames=599 rate=29.95 intervals 2:596 3:2
+PASS pause freeze/resume: start tick 478, resume end 690, distance 40041, 175 paused frames; no CD/SFX leakage
+PASS independent music mute with SFX 2 peak 837, SFX 1 peak 517, SFX 0 silent
+PASS restart preserves both levels
+PASS music 1 audible with SFX 0; both levels survive resume & selection
+PASS all pause/mixer paths
+MENU LINGER 35s
+COUNTDOWN stage=1 number=3 frame=2276 elapsed=0 peak=9144
+COUNTDOWN stage=1 number=2 frame=2326 elapsed=0 peak=9144
+COUNTDOWN stage=1 number=1 frame=2386 elapsed=0 peak=9144
+GO stage=1 frame=2446 elapsed=1 peak=9144
+AUDIO track=1 secs=0 peak=9144
+track=1 frame=0 ticks=1 distance=3 speed=3
+AUDIO track=1 secs=10 peak=9182
+track=1 frame=1000 ticks=1002 distance=123418 speed=145
+AUDIO track=1 secs=20 peak=15847
+AUDIO track=1 secs=30 peak=13384
+track=1 frame=2000 ticks=2000 distance=249160 speed=145
+AUDIO track=1 secs=40 peak=10654
+AUDIO track=1 secs=50 peak=10274
+track=1 frame=3000 ticks=3001 distance=394305 speed=145
+AUDIO track=1 secs=60 peak=17630
+track=1 frame=4000 ticks=3998 distance=538870 speed=145
+AUDIO track=1 secs=70 peak=16970
+AUDIO track=1 secs=80 peak=16318
+track=1 frame=5000 ticks=4999 distance=684015 speed=145
+AUDIO track=1 secs=90 peak=17039
+AUDIO track=1 secs=100 peak=16290
+track=1 frame=6000 ticks=5997 distance=833052 speed=189
+AUDIO track=1 secs=110 peak=14521
+AUDIO track=1 secs=112 peak=16029
+AUDIO track=1 secs=113 peak=14503
+AUDIO track=1 secs=114 peak=16044
+AUDIO track=1 secs=115 peak=14161
+AUDIO track=1 secs=116 peak=11206
+track=1 frame=7000 ticks=6996 distance=961243 speed=145
+AUDIO track=1 secs=117 peak=1553
+AUDIO track=1 secs=118 peak=1090
+AUDIO track=1 secs=119 peak=907
+PASS TR 1 place=1 winner=0 ticks=7191 distance=989518 peak=17630 last_music_min=1090 max=16044
+COUNTDOWN stage=2 number=3 frame=9801 elapsed=0 peak=1116
+COUNTDOWN stage=2 number=2 frame=9853 elapsed=0 peak=1132
+COUNTDOWN stage=2 number=1 frame=9913 elapsed=0 peak=1133
+GO stage=2 frame=9973 elapsed=1 peak=1216
+AUDIO track=2 secs=0 peak=1216
+track=2 frame=0 ticks=1 distance=3 speed=3
+AUDIO track=2 secs=10 peak=17466
+track=2 frame=1000 ticks=1002 distance=118011 speed=145
+AUDIO track=2 secs=20 peak=13316
+AUDIO track=2 secs=30 peak=8327
+track=2 frame=2000 ticks=2000 distance=252831 speed=145
+AUDIO track=2 secs=40 peak=12979
+AUDIO track=2 secs=50 peak=16646
+track=2 frame=3000 ticks=2999 distance=392263 speed=145
+AUDIO track=2 secs=59 peak=15183
+AUDIO track=2 secs=60 peak=14335
+AUDIO track=2 secs=61 peak=15955
+AUDIO track=2 secs=62 peak=12541
+AUDIO track=2 secs=63 peak=15270
+AUDIO track=2 secs=64 peak=13775
+AUDIO track=2 secs=65 peak=1257
+AUDIO track=2 secs=66 peak=898
+track=2 frame=4000 ticks=4000 distance=531970 speed=145
+PASS TR 2 place=1 winner=0 ticks=4006 distance=532840 peak=17466 last_music_min=1257 max=15955
+COUNTDOWN stage=3 number=3 frame=14143 elapsed=0 peak=1125
+COUNTDOWN stage=3 number=2 frame=14193 elapsed=0 peak=1132
+COUNTDOWN stage=3 number=1 frame=14253 elapsed=0 peak=1133
+GO stage=3 frame=14313 elapsed=1 peak=1216
+AUDIO track=3 secs=0 peak=1216
+track=3 frame=0 ticks=1 distance=3 speed=3
+AUDIO track=3 secs=10 peak=14970
+track=3 frame=1000 ticks=1000 distance=120718 speed=145
+AUDIO track=3 secs=20 peak=16882
+AUDIO track=3 secs=30 peak=16221
+track=3 frame=2000 ticks=2000 distance=264918 speed=145
+AUDIO track=3 secs=40 peak=17569
+AUDIO track=3 secs=50 peak=15608
+track=3 frame=3000 ticks=3001 distance=410063 speed=145
+AUDIO track=3 secs=60 peak=6631
+track=3 frame=4000 ticks=3999 distance=561476 speed=145
+AUDIO track=3 secs=70 peak=12073
+AUDIO track=3 secs=80 peak=16723
+track=3 frame=5000 ticks=4997 distance=712889 speed=145
+AUDIO track=3 secs=90 peak=16524
+AUDIO track=3 secs=100 peak=13192
+track=3 frame=6000 ticks=5997 distance=857889 speed=145
+AUDIO track=3 secs=110 peak=11262
+track=3 frame=7000 ticks=6995 distance=1002599 speed=145
+AUDIO track=3 secs=120 peak=776
+PASS TR 3 place=1 winner=0 ticks=7233 distance=1037109 peak=17743 last_music_min=32768 max=0
+COUNTDOWN stage=4 number=3 frame=21712 elapsed=0 peak=1125
+COUNTDOWN stage=4 number=2 frame=21762 elapsed=0 peak=1132
+COUNTDOWN stage=4 number=1 frame=21822 elapsed=0 peak=1133
+GO stage=4 frame=21882 elapsed=1 peak=1216
+AUDIO track=4 secs=0 peak=1216
+track=4 frame=0 ticks=1 distance=3 speed=3
+AUDIO track=4 secs=10 peak=12993
+track=4 frame=1000 ticks=1002 distance=123368 speed=145
+AUDIO track=4 secs=20 peak=13404
+AUDIO track=4 secs=30 peak=16131
+track=4 frame=2000 ticks=2000 distance=268078 speed=145
+MOON entry ticks=2340
+AUDIO track=4 secs=40 peak=5831
+AUDIO track=4 secs=50 peak=9923
+track=4 frame=3000 ticks=3003 distance=414266 speed=145
+MOON exit ticks=3060
+AUDIO track=4 secs=60 peak=17424
+track=4 frame=4000 ticks=4002 distance=559182 speed=145
+AUDIO track=4 secs=70 peak=16917
+AUDIO track=4 secs=80 peak=16296
+track=4 frame=5000 ticks=5003 distance=704327 speed=145
+HEAVEN entry ticks=5223 elapsed_ms=87050
+AUDIO track=4 secs=90 peak=16992
+AUDIO track=4 secs=100 peak=7510
+track=4 frame=6000 ticks=6000 distance=848892 speed=145
+PASS TR 4 place=1 winner=0 ticks=6525 distance=925017 peak=17669 last_music_min=32768 max=0
+PASS all native races

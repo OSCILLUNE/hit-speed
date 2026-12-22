@@ -1,0 +1,5 @@
+PASS pause freeze/resume: start tick 479, resume end 691, distance 43053, 175 paused frames; no CD/SFX leakage
+PASS independent music mute with SFX 2 peak 795, SFX 1 peak 517, SFX 0 silent
+PASS restart preserves both levels
+PASS music 1 audible with SFX 0; both levels survive resume & selection
+PASS all pause/mixer paths

@@ -1,0 +1,5 @@
+Filesystem                Size      Used Available Use% Mounted on
+tmpfs                   387.2M      8.8M    378.4M   2% /run
+tmpfs                   967.9M    967.9M         0 100% /tmp
+POST_RESTORE samples=102900 stereo=87865
+PASS exact ARM core rendered 1522 frames; save/load restored RAM, ID f5853da027f4b8bd, slot exists 1

@@ -1,0 +1,12 @@
+build/stage4-long-output.pcm: capture=230.54998s peak=17517 source=108.53878s
+  source   2.00s at out   2.30s  rho=0.8800 offset=+0.3019s  side_gain=0.4529
+  source  39.00s at out  39.30s  rho=0.9526 offset=+0.3019s  side_gain=0.4937
+  source  51.00s at out  51.30s  rho=0.9748 offset=+0.3019s  side_gain=0.5030
+  source  87.00s at out  87.30s  rho=0.9255 offset=+0.3019s  side_gain=0.4702
+  source 100.00s at out 100.30s  rho=0.9546 offset=+0.3019s  side_gain=0.4958
+  source 105.00s at out 105.30s  rho=0.9842 offset=+0.3019s  side_gain=0.5138
+  source   2.00s at out 110.96s  rho=0.9478 offset=+0.4180s  side_gain=0.4796
+  source  12.00s at out 120.96s  rho=0.9872 offset=+0.4180s  side_gain=0.5103
+  source  45.00s at out 153.96s  rho=0.9745 offset=+0.4180s  side_gain=0.5057
+  source 100.00s at out 208.96s  rho=0.9825 offset=+0.4180s  side_gain=0.5089
+PASS: expected stereo song matched at every sampled time; no clipping

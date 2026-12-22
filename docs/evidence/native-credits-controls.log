@@ -1,0 +1,5 @@
+PASS center/deadzone and analog right on driver search
+DualShock mode: 73
+PASS Credits from driver, course and pause, preserving race time and distance
+PASS analog steering; DualShock analog mode active=1
+PASS R1 dispatched real pickup 1 at frame 275

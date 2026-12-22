@@ -1,0 +1,2 @@
+POST_RESTORE samples=102900 stereo=87882
+PASS exact ARM core rendered 1522 frames; save/load restored RAM, ID 46c0e82f61e8760f, slot exists 1

@@ -1,0 +1,6 @@
+Approved artwork: HIT SPEED + HIT X sunset racing scene.
+Owner provided the downloaded JPEG and explicitly approved it as the reference and in-game splash on 2026-12-22.
+Owner identifies the output as Gemini artwork. The original, unchanged 2304 x 1728 JPEG (4:3) is preserved in media/hit-speed-cover.jpeg.
+SHA-256: bd5f226f529a6616fa8f98d3407b23cc92e84d2d34e912e10c5e3365cd978e7d.
+The in-game derivative preserves the full frame. It was downsampled to 320 x 240 with Lanczos, quantized to native PSX RGB555 and copied as-is to VRAM. No added type, replacing the old splash overlay.
+Owner approval for this project is recorded; legal terms for any broader publication still require separate review.

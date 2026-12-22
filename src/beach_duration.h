@@ -1,0 +1,1 @@
+#define BEACH_MS 99422

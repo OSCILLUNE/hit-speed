@@ -1,0 +1,14 @@
+driver=0 game_ticks=1198 frames=563 rate=28.15 intervals 2:490 3:72
+driver=1 game_ticks=1199 frames=572 rate=28.60 intervals 2:515 3:56
+driver=2 game_ticks=1198 frames=586 rate=29.30 intervals 2:558 3:27
+driver=3 game_ticks=1200 frames=596 rate=29.80 intervals 2:586 3:9
+real	0m 0.65s
+user	0m 0.65s
+sys	0m 0.02s
+driver=0 game_ticks=1200 frames=600 rate=30.00 intervals 2:598 3:1
+driver=1 game_ticks=1198 frames=599 rate=29.95 intervals 2:596 3:2
+driver=2 game_ticks=1198 frames=599 rate=29.95 intervals 2:597 3:1
+driver=3 game_ticks=1198 frames=599 rate=29.95 intervals 2:596 3:2
+real	0m 0.59s
+user	0m 0.59s
+sys	0m 0.01s

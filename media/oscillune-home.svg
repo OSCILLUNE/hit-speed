@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="172" height="32" viewBox="0 0 172 32" role="img" aria-labelledby="title">
+  <title id="title">OSCILLUNE · Studio home</title>
+  <rect x=".5" y=".5" width="171" height="31" rx="7" fill="#21162e" stroke="#674778"/>
+  <rect x="5" y="5" width="22" height="22" rx="5" fill="#332049"/>
+  <path d="M8 17h4l2-5 3 9 2-6h5" fill="none" stroke="#83ffe1" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="22" cy="10" r="1.2" fill="#ffa0de"/>
+  <text x="34" y="13.7" fill="#f7edf7" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="10.8" font-weight="700" letter-spacing="1.2">OSCILLUNE</text>
+  <text x="34" y="24.4" fill="#c7b9d1" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="7.5" letter-spacing=".8">STUDIO HOME</text>
+  <path d="M152 21l8-8m-7 0h7v7" fill="none" stroke="#83ffe1" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

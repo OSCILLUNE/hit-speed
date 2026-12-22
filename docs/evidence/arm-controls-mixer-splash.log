@@ -1,0 +1,17 @@
+PASS center/deadzone and analog right on driver search
+DualShock mode: 73
+PASS Credits from driver, course and pause, preserving race time and distance
+PASS analog steering; DualShock analog mode active=1
+PASS R1 dispatched real pickup 1 at frame 278
+PASS pause freeze/resume: start tick 484, resume end 696, distance 52970, 175 paused frames; no CD/SFX leakage
+PASS independent music mute with SFX 2 peak 861, SFX 1 peak 554, SFX 0 silent
+PASS restart preserves both levels
+PASS music 1 audible with SFX 0; both levels survive resume & selection
+PASS all pause/mixer paths
+BEFORE skip at host frame 460: peak=9144 state still splash
+PASS splash hold, held boot key, and transition controls
+BEFORE skip at host frame 460: peak=9144 state still splash
+PASS splash hold, held boot key, and transition controls
+PASS splash hold, held boot key, and transition controls
+PASS splash hold, held boot key, and transition controls
+PASS splash hold, held boot key, and transition controls

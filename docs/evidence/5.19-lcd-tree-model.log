@@ -1,0 +1,7 @@
+Per-side real gaps: [(2112, 540), (2288, 1114), (2464, 1693), (2640, 1108), (2816, 544)]
+Per-side real gaps: [(2112, 498), (2288, 1151), (2464, 1711), (2640, 1130), (2816, 509)]
+Regular 19 fps schedule over 60 ticks: {3: 16, 4: 3}
+PASS 3 ticks maximum boost displacement=594, half of minimum sequence gap=1056.
+PASS 4 ticks maximum boost displacement=792, half of minimum sequence gap=1056.
+PASS 5 ticks maximum boost displacement=990, half of minimum sequence gap=1056.
+Six-tick intervals at full boost may still alias; non-periodic spacing, offset and size reduce recurrence.

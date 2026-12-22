@@ -1,0 +1,58 @@
+{
+  "2": {
+    "source_sha256": "0663a74048f3e5204f663f346e02efeea3dd8e3b537b1745cb840a09fd95295a",
+    "source_seconds": 14.064285714285715,
+    "disc_seconds": 14.064285714285715,
+    "disc_pcm_sha256": "0663a74048f3e5204f663f346e02efeea3dd8e3b537b1745cb840a09fd95295a"
+  },
+  "3": {
+    "source_sha256": "ec179905cce1fbd23dad98027c3a91757da9b738b818f93f56fd5fa4146da807",
+    "source_seconds": 119.84979591836735,
+    "kept_first_pass_seconds": 119.22,
+    "last_250ms_rms_dbfs": -63.5,
+    "removed_suffix_rms_dbfs": -69.1,
+    "disc_seconds": 119.22,
+    "disc_pcm_sha256": "30023af5ef5d9f4a8e2507d2e5ebde4e7a1b855ecdb66de7dad843051aef0c18"
+  },
+  "4": {
+    "source_sha256": "8ce2b647cac6b16f5c02b9f297678dd2723616b6ee6eca2106406ce3baed20fc",
+    "source_seconds": 66.76897959183674,
+    "kept_first_pass_seconds": 64.32,
+    "last_250ms_rms_dbfs": -66.5,
+    "removed_suffix_rms_dbfs": -90.3,
+    "disc_seconds": 64.31997732426304,
+    "disc_pcm_sha256": "a4b8ebb42985a7c6563db2d1ec8b3d343ed5b411522b9c1db4d4acc5a115879a"
+  },
+  "5": {
+    "source_sha256": "89658018df0a4203e33eb1f91478db262a938f2ee30f0d761e73d4558db3408d",
+    "source_seconds": 120.55510204081632,
+    "kept_first_pass_seconds": 119.42,
+    "last_250ms_rms_dbfs": -56.8,
+    "removed_suffix_rms_dbfs": -60.9,
+    "disc_seconds": 119.42,
+    "disc_pcm_sha256": "24710562c13171024677135b8ab4dddd38a16bd6f2b9305e8742baf4235fcd2c"
+  },
+  "6": {
+    "source_sha256": "b1b0e7e8864ea07dbfc7336ee55ba5947e2a53deb2caad6bc54a2516db63eb8a",
+    "source_seconds": 99.42199546485261,
+    "kept_first_pass_seconds": 97.85,
+    "last_250ms_rms_dbfs": -58.1,
+    "removed_suffix_rms_dbfs": -73.5,
+    "disc_seconds": 97.85,
+    "disc_pcm_sha256": "a619829916c7ae394804de9f312f30296534292501abce14ba03ceec098fc3a8"
+  },
+  "7": {
+    "source_sha256": "a8180b17f5f104c173bd46677d646837f14b132ede24f93482a3238170196492",
+    "source_seconds": 108.53877551020408,
+    "repeat_starts": [
+      104.85333333333334,
+      209.70666666666668
+    ],
+    "join_seconds": 2.3666666666666667,
+    "kept_first_pass_seconds": 107.22,
+    "last_250ms_rms_dbfs": -54.8,
+    "removed_suffix_rms_dbfs": -59.2,
+    "disc_seconds": 316.9266666666667,
+    "disc_pcm_sha256": "cf8cdaee41a11dd936c59c5f12aa4eae765d14b4f612291a850b8315cee0864e"
+  }
+}

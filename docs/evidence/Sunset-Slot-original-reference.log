@@ -1,0 +1,15 @@
+direct synthesis sample frames: 620235 MP3 decoded sample frames: 620235
+channel=0, second= 0, rho=0.999362 offset=0 samples export_gain=0.77901
+channel=0, second= 2, rho=0.999699 offset=0 samples export_gain=0.77947
+channel=0, second= 5, rho=0.999985 offset=0 samples export_gain=0.77990
+channel=0, second= 8, rho=0.999670 offset=0 samples export_gain=0.77926
+channel=0, second=11, rho=0.999885 offset=0 samples export_gain=0.77970
+channel=0, second=13, rho=0.997234 offset=0 samples export_gain=0.77658
+channel=1, second= 0, rho=0.999690 offset=0 samples export_gain=0.77946
+channel=1, second= 2, rho=0.999700 offset=0 samples export_gain=0.77938
+channel=1, second= 5, rho=0.999989 offset=0 samples export_gain=0.77985
+channel=1, second= 8, rho=0.999726 offset=0 samples export_gain=0.77943
+channel=1, second=11, rho=0.999940 offset=0 samples export_gain=0.77978
+channel=1, second=13, rho=0.998300 offset=0 samples export_gain=0.77645
+SHA256 PCM direct synthesis 49eac5cdce2b918973f9abf75e187e27b971338451422364854ca9989a4a3188
+PASS: original synth and MP3 contain same composition, timing, stereo channels and gain curve

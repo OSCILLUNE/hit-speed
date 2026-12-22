@@ -1,0 +1,10 @@
+PASS all 4 showroom selections, wrapping, Credits and race selection
+driver=0 game_ticks=1200 frames=600 rate=30.00 intervals 2:598 3:1
+driver=1 game_ticks=1198 frames=599 rate=29.95 intervals 2:596 3:2
+driver=2 game_ticks=1198 frames=599 rate=29.95 intervals 2:597 3:1
+driver=3 game_ticks=1198 frames=599 rate=29.95 intervals 2:596 3:2
+PASS pause freeze/resume: start tick 478, resume end 690, distance 40041, 175 paused frames; no CD/SFX leakage
+PASS independent music mute with SFX 2 peak 837, SFX 1 peak 517, SFX 0 silent
+PASS restart preserves both levels
+PASS music 1 audible with SFX 0; both levels survive resume & selection
+PASS all pause/mixer paths

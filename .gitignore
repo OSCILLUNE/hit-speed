@@ -1,0 +1,23 @@
+.DS_Store
+__pycache__/
+*.pyc
+/src/build/
+/src/HIT SPEED.bin
+/src/HIT SPEED.cue
+/src/SHA256SUMS.txt
+/src/encode_adpcm
+/src/azure-metadata.txt
+*.zip
+*.exe
+*.elf
+*.iso
+*.chd
+*.dd
+*.mp3
+*.wav
+/src/cdda-manifest.json
+*.pcm
+*.brr
+*.flac
+*.m4a
+/private-media/

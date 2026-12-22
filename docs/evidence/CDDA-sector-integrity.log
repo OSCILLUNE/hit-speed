@@ -1,0 +1,5 @@
+PASS track 02: exact PCM 2480940 bytes, 2 s pregap, 420 bytes zero sector padding
+PASS track 03: exact PCM 21141504 bytes, 2 s pregap, 624 bytes zero sector padding
+PASS track 04: exact PCM 11778048 bytes, 2 s pregap, 768 bytes zero sector padding
+PASS track 05: exact PCM 21265920 bytes, 2 s pregap, 864 bytes zero sector padding
+PASS track 06: exact PCM 19146240 bytes, 2 s pregap, 1392 bytes zero sector padding

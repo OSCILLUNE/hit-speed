@@ -1,0 +1,25 @@
+HIT SPEED 5.19 | Exact build evidence
+Input objects: game.o (project C), splash_assets.o (project raw raster incbin), music.o (project C), music_assets.o (project assembly).
+Link: ld.lld -m elf32ltsmip -T layout.ld -o build/game.elf build/game.o build/splash_assets.o build/music.o build/music_assets.o
+No linker library arguments, no SDK objects, no crt, no libc, no compiler-rt. The project C start function initializes BSS and uses hardware MMIO. The game expects a PSX-compatible execution environment; no stock BIOS is distributed.
+Glyphs: inline font[73][7] in game.c rasterized by project code. Original 43 literal masks exactly match the first 43 in the preserved 4.0 QA source; no external font file or library. Textual lineage, not independent proof of authorship.
+
+Elf file type is EXEC (Executable file)
+Entry point 0x80010000
+There are 4 program headers, starting at offset 52
+
+Program Headers:
+  Type           Offset   VirtAddr   PhysAddr   FileSiz MemSiz  Flg Align
+  LOAD           0x010000 0x80010000 0x80010000 0x210f0 0x210f0 R E 0x10000
+  LOAD           0x031100 0x80031100 0x80031100 0x26ea0 0x26ea0 R   0x10000
+  LOAD           0x057fa0 0x80057fa0 0x80057fa0 0x00020 0x00490 RW  0x10000
+  GNU_STACK      0x000000 0x00000000 0x00000000 0x00000 0x00000 RW  0x0
+
+ Section to Segment mapping:
+  Segment Sections...
+   00     .text
+   01     .rodata
+   02     .data .bss
+   03
+   None   .symtab .shstrtab .strtab
+Undefined symbols (nothing should follow):

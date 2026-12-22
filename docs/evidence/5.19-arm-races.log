@@ -1,0 +1,166 @@
+MENU LINGER 35s
+COUNTDOWN stage=1 number=3 frame=2314 elapsed=0 peak=9144
+COUNTDOWN stage=1 number=2 frame=2364 elapsed=0 peak=9144
+COUNTDOWN stage=1 number=1 frame=2424 elapsed=0 peak=9144
+GO stage=1 frame=2484 elapsed=1 peak=9144
+AUDIO track=1 secs=0 peak=9144
+track=1 frame=0 ticks=1 distance=3 speed=3
+AUDIO track=1 secs=10 peak=9213
+track=1 frame=1000 ticks=1011 distance=128842 speed=170
+AUDIO track=1 secs=20 peak=15357
+AUDIO track=1 secs=30 peak=13177
+track=1 frame=2000 ticks=2010 distance=280334 speed=145
+AUDIO track=1 secs=40 peak=9885
+AUDIO track=1 secs=50 peak=10428
+track=1 frame=3000 ticks=3008 distance=427958 speed=189
+AUDIO track=1 secs=60 peak=17326
+track=1 frame=4000 ticks=4006 distance=579129 speed=145
+AUDIO track=1 secs=70 peak=16707
+AUDIO track=1 secs=80 peak=17170
+track=1 frame=5000 ticks=5007 distance=724274 speed=145
+AUDIO track=1 secs=90 peak=16757
+AUDIO track=1 secs=100 peak=16844
+track=1 frame=6000 ticks=6006 distance=869129 speed=145
+AUDIO track=1 secs=109 peak=16396
+AUDIO track=1 secs=110 peak=14757
+AUDIO track=1 secs=111 peak=15501
+AUDIO track=1 secs=112 peak=16548
+AUDIO track=1 secs=113 peak=13984
+AUDIO track=1 secs=114 peak=15614
+AUDIO track=1 secs=115 peak=13815
+AUDIO track=1 secs=116 peak=10219
+track=1 frame=7000 ticks=7004 distance=1013839 speed=145
+TRACTION stage=1 wet=1 dry=1 wetbrake=1 drybrake=1
+PASS stage 1 dry/wet physical braking: 6 / 4 speed units per tick
+AUDIO-MARK track=1 line=186 horizon=304 after=982 game_ticks=7008
+PASS TR 1 place=1 winner=0 ticks=7008 distance=1014419 peak=17585 last_music_min=13815 max=16548
+COUNTDOWN stage=2 number=3 frame=9615 elapsed=0 peak=1541
+COUNTDOWN stage=2 number=2 frame=9667 elapsed=0 peak=1541
+COUNTDOWN stage=2 number=1 frame=9727 elapsed=0 peak=1541
+GO stage=2 frame=9787 elapsed=1 peak=1541
+AUDIO track=2 secs=0 peak=1541
+track=2 frame=0 ticks=1 distance=3 speed=3
+AUDIO track=2 secs=10 peak=17209
+track=2 frame=1000 ticks=1011 distance=114562 speed=145
+AUDIO track=2 secs=20 peak=13110
+AUDIO track=2 secs=30 peak=8455
+track=2 frame=2000 ticks=2010 distance=233027 speed=65
+AUDIO track=2 secs=40 peak=12772
+AUDIO track=2 secs=50 peak=14092
+track=2 frame=3000 ticks=3008 distance=372010 speed=145
+AUDIO track=2 secs=56 peak=13760
+AUDIO track=2 secs=57 peak=16895
+AUDIO track=2 secs=58 peak=13867
+AUDIO track=2 secs=59 peak=14524
+AUDIO track=2 secs=60 peak=15925
+AUDIO track=2 secs=61 peak=14338
+AUDIO track=2 secs=62 peak=12376
+AUDIO track=2 secs=63 peak=14158
+TRACTION stage=2 wet=1 dry=1 wetbrake=1 drybrake=1
+PASS stage 2 dry/wet physical braking: 6 / 4 speed units per tick
+AUDIO-MARK track=2 line=312 horizon=430 after=84 game_ticks=3812
+PASS TR 2 place=4 winner=5 ticks=3812 distance=476453 peak=17209 last_music_min=12376 max=16895
+COUNTDOWN stage=3 number=3 frame=13735 elapsed=0 peak=14890
+COUNTDOWN stage=3 number=2 frame=13785 elapsed=0 peak=14890
+COUNTDOWN stage=3 number=1 frame=13845 elapsed=0 peak=14890
+GO stage=3 frame=13905 elapsed=1 peak=14890
+AUDIO track=3 secs=0 peak=14890
+track=3 frame=0 ticks=1 distance=3 speed=3
+LCD 00 n=260 tick=272 speed=148 dist=26205
+LCD 01 n=263 tick=272 speed=148 dist=26205
+LCD 02 n=266 tick=276 speed=97 dist=26743
+LCD 03 n=269 tick=279 speed=106 dist=27052
+LCD 04 n=272 tick=283 speed=118 dist=27506
+LCD 05 n=275 tick=283 speed=118 dist=27506
+LCD 06 n=278 tick=287 speed=130 dist=28008
+LCD 07 n=282 tick=291 speed=142 dist=28558
+LCD 08 n=285 tick=295 speed=101 dist=29128
+LCD 09 n=288 tick=299 speed=113 dist=29562
+LCD 10 n=291 tick=299 speed=113 dist=29562
+LCD 11 n=294 tick=303 speed=125 dist=30044
+LCD 12 n=297 tick=307 speed=137 dist=30574
+LCD 13 n=301 tick=311 speed=145 dist=31147
+LCD 14 n=304 tick=315 speed=53 dist=31587
+LCD 15 n=307 tick=315 speed=53 dist=31587
+LCD 16 n=310 tick=319 speed=65 dist=31829
+LCD 17 n=313 tick=323 speed=77 dist=32119
+LCD 18 n=316 tick=327 speed=89 dist=32457
+LCD 5-tick test n=335 tick=343 speed=137 dist=34289
+LCD 5-tick test n=340 tick=351 speed=145 dist=35442
+AUDIO track=3 secs=10 peak=15955
+track=3 frame=1000 ticks=1011 distance=127569 speed=145
+AUDIO track=3 secs=20 peak=13664
+AUDIO track=3 secs=30 peak=15379
+track=3 frame=2000 ticks=2009 distance=252781 speed=145
+AUDIO track=3 secs=40 peak=16725
+AUDIO track=3 secs=50 peak=16439
+track=3 frame=3000 ticks=3007 distance=397491 speed=145
+AUDIO track=3 secs=60 peak=6668
+track=3 frame=4000 ticks=4006 distance=539484 speed=145
+AUDIO track=3 secs=70 peak=11694
+AUDIO track=3 secs=80 peak=17558
+track=3 frame=5000 ticks=5007 distance=683356 speed=145
+AUDIO track=3 secs=90 peak=16656
+AUDIO track=3 secs=100 peak=15106
+track=3 frame=6000 ticks=6005 distance=822498 speed=145
+AUDIO track=3 secs=110 peak=11579
+track=3 frame=7000 ticks=7003 distance=965751 speed=145
+TRACTION stage=3 wet=1 dry=1 wetbrake=1 drybrake=1
+PASS stage 3 dry/wet physical braking: 6 / 4 speed units per tick
+AUDIO-MARK track=3 line=888 horizon=1004 after=658 game_ticks=7041
+PASS TR 3 place=1 winner=0 ticks=7041 distance=971261 peak=17725 last_music_min=32768 max=0
+COUNTDOWN stage=4 number=3 frame=21069 elapsed=0 peak=1215
+COUNTDOWN stage=4 number=2 frame=21119 elapsed=0 peak=1215
+COUNTDOWN stage=4 number=1 frame=21179 elapsed=0 peak=1215
+GO stage=4 frame=21239 elapsed=1 peak=1216
+AUDIO track=4 secs=0 peak=1216
+track=4 frame=0 ticks=1 distance=3 speed=3
+AUDIO track=4 secs=10 peak=15592
+track=4 frame=1000 ticks=1021 distance=126622 speed=81
+AUDIO track=4 secs=20 peak=16680
+AUDIO track=4 secs=30 peak=15454
+track=4 frame=2000 ticks=2024 distance=280506 speed=145
+AUDIO track=4 secs=40 peak=15468
+AUDIO track=4 secs=50 peak=8666
+track=4 frame=3000 ticks=3023 distance=399202 speed=145
+AUDIO track=4 secs=60 peak=9275
+track=4 frame=4000 ticks=4024 distance=544347 speed=145
+AUDIO track=4 secs=70 peak=16763
+AUDIO track=4 secs=80 peak=15985
+track=4 frame=5000 ticks=5022 distance=689057 speed=145
+AUDIO track=4 secs=90 peak=16757
+SAND ticks=5793 covered-slip=1 dry-opposite=1
+PASS beach: sand can extend to midline and is slippery only on the covered right-hand strip
+TRACTION stage=4 wet=1 dry=1 wetbrake=1 drybrake=1
+PASS stage 4 dry/wet physical braking: 6 / 4 speed units per tick
+AUDIO-MARK track=4 line=824 horizon=942 after=596 game_ticks=5793
+PASS TR 4 place=1 winner=0 ticks=5793 distance=800852 peak=17587 last_music_min=32768 max=0
+COUNTDOWN stage=5 number=3 frame=27157 elapsed=0 peak=1203
+COUNTDOWN stage=5 number=2 frame=27207 elapsed=0 peak=1203
+COUNTDOWN stage=5 number=1 frame=27267 elapsed=0 peak=1203
+GO stage=5 frame=27327 elapsed=1 peak=1216
+AUDIO track=5 secs=0 peak=1216
+track=5 frame=0 ticks=1 distance=3 speed=3
+AUDIO track=5 secs=10 peak=14008
+track=5 frame=1000 ticks=1002 distance=106641 speed=145
+AUDIO track=5 secs=20 peak=12844
+AUDIO track=5 secs=30 peak=16128
+track=5 frame=2000 ticks=2000 distance=249735 speed=145
+MOON entry ticks=2340
+AUDIO track=5 secs=40 peak=6566
+MOON exit ticks=3000
+AUDIO track=5 secs=50 peak=10227
+track=5 frame=3000 ticks=3003 distance=393138 speed=145
+AUDIO track=5 secs=60 peak=16204
+track=5 frame=4000 ticks=4004 distance=519243 speed=145
+AUDIO track=5 secs=70 peak=16388
+AUDIO track=5 secs=80 peak=17585
+track=5 frame=5000 ticks=5002 distance=663953 speed=145
+HEAVEN entry ticks=5222 elapsed_ms=87033
+AUDIO track=5 secs=90 peak=16976
+AUDIO track=5 secs=100 peak=9749
+track=5 frame=6000 ticks=6001 distance=808808 speed=145
+AUDIO track=5 secs=110 peak=9135
+AUDIO-MARK track=5 line=644 horizon=762 after=416 game_ticks=6644
+PASS TR 5 place=4 winner=3 ticks=6644 distance=902043 peak=17605 last_music_min=32768 max=0
+PASS all five races

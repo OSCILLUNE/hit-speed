@@ -1,0 +1,7 @@
+* text=auto
+*.brr binary
+*.idx binary
+*.pal binary
+*.png binary
+*.jpeg binary
+*.rgb555 binary

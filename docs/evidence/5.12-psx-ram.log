@@ -1,0 +1,5 @@
+8002c630 R splash_pixels
+80052240 B __bss_start
+80052690 B __bss_end
+   text	   data	    bss	    dec	    hex	filename
+ 270856	     32	   1104	 271992	  42678	build/game.elf

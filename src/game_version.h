@@ -1,0 +1,4 @@
+#ifndef HIT_SPEED_GAME_VERSION_H
+#define HIT_SPEED_GAME_VERSION_H
+#define GAME_VERSION "5.19"
+#endif

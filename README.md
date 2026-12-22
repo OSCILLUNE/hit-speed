@@ -1,0 +1,94 @@
+<div align="center">
+
+<img src="media/hit-speed-cover.jpeg" alt="HIT SPEED and HIT X over a sunset racing scene" width="860">
+
+<a href="https://oscillune.github.io/"><img src="media/oscillune-home.svg" alt="OSCILLUNE · Studio home" width="172" height="32"></a>
+
+# HIT SPEED
+
+**A native PlayStation homebrew arcade racer. Four drivers. Five courses. Nine on the grid.**
+
+`LOW-POLY RACING` · `TIMED CHASES` · `ARCADE ITEMS` · `ORIGINAL SOUNDTRACK`
+
+**Private development snapshot · 5.19 private QA candidate**
+
+[User manual](docs/USER-MANUAL.md) · [Private QA build](game/HIT%20SPEED.chd) · [Build guide](docs/BUILD.md) · [Changelog](CHANGELOG.md)
+
+[Install](#installation) · [Screenshots](#screenshots) · [Controls](#controls) · [Download](#download) · [Credits and licensing](LICENSING.md)
+
+**Support OSCILLUNE:** [Ko-fi](https://ko-fi.com/arpeggigator) · [GitHub Sponsors](https://github.com/sponsors/OSCILLUNE) · [YouTube](https://www.youtube.com/@OSCILLUNE)
+
+</div>
+
+---
+
+## What it is
+
+Pick a driver, fight through a pack of eight rivals and use arcade items to make room. The first four courses are timed chases; **Divine Intervention** is a point-to-point race with a finish line. Look for nine letter pickups spelling **OSCILLUNE** for the bonus trophy sequence.
+
+| Driver | Vehicle | Specialty |
+| --- | --- | --- |
+| ArpeggiGator | Bombardino GT | Rotator engine |
+| SampleTERM | ROOT CLI | Heavy payload |
+| EMUPLER | HEADCOMPAT | EMU launch |
+| Magaretto | Sucker-2 | Dust-free turbo |
+
+## Courses
+
+1. **Muddy Horizon** — a golden-hour timed chase with “Last Boss.”
+2. **Rain in the Neon City** — a faster night run with “Over the Redline.”
+3. **White Line** — icy stretches, snow and intermittent whiteouts, scored by “Twilight Glide.”
+4. **Barefoot Inferno** — tropical palms, shoreline and a volcano, with loose sand spilling from the right onto the road.
+5. **Divine Intervention** — a finish-line race through Moon Heaven and Vaporwave Heaven. “Azure Pursuit” loops on longer runs.
+
+## Screenshots
+
+All images below are 320×240 gameplay captures from the 5.19 CHD running on ARM PCSX-ReARMed.
+
+<p align="center">
+  <img src="media/gameplay/showroom-bombardino.png" width="320" alt="Vehicle select: ArpeggiGator's Bombardino GT">
+  <img src="media/gameplay/showroom-root-cli.png" width="320" alt="Vehicle select: SampleTERM's ROOT CLI">
+  <img src="media/gameplay/showroom-headcompat.png" width="320" alt="Vehicle select: EMUPLER's HEADCOMPAT">
+  <img src="media/gameplay/showroom-sucker-2.png" width="320" alt="Vehicle select: Magaretto's SUCKER-2">
+</p>
+
+<p align="center">
+  <img src="media/gameplay/muddy-horizon.png" width="320" alt="Racing on Muddy Horizon">
+  <img src="media/gameplay/rain-in-the-neon-city.png" width="320" alt="City race in the rain">
+  <img src="media/gameplay/white-line.png" width="320" alt="White Line snowy road">
+  <img src="media/gameplay/barefoot-inferno.png" width="320" alt="Barefoot Inferno beach sand drifts">
+  <img src="media/gameplay/divine-intervention.png" width="320" alt="Vaporwave Heaven in Divine Intervention">
+</p>
+
+The title and selection menus play “Sunset Slot.” The disc carries all six pieces as 44.1 kHz, 16-bit stereo CD audio. See [source provenance and limitations](LICENSING.md).
+
+## Installation
+
+1. Download the [private 5.19 CHD](game/HIT%20SPEED.chd) and check its [SHA-256](docs/evidence/5.19-disc-sha256.txt).
+2. On EMUPLER 0.2.0.67, copy it into `emupler/roms/psx/` on the SD card. Keep only the CHD visible in the PSX library, preserve your saves, then select **HIT SPEED**.
+3. On a desktop, open the CHD with a PSX emulator that supports multi-track CHD and CD-DA.
+
+## Controls
+
+| During play | Control |
+| --- | --- |
+| Steer | D-pad left / right or the left analog stick |
+| Throttle | Cross or D-pad up |
+| Brake | Square or D-pad down |
+| Use held item | Circle or R1 |
+| Pause and open race options | Select |
+| Adjust Music or SFX level in Pause | Left / right or Cross |
+
+See the [user manual](docs/USER-MANUAL.md) for menu controls, race modes and decoding the progress bar. No Sony BIOS, commercial game image, emulator executable or console firmware is included. This is an independent project, not an official Sony or AKAI product.
+
+## Download
+
+**[HIT SPEED 5.19 (.chd, 59.34 MB)](game/HIT%20SPEED.chd)** is available to authorized collaborators in this private repository. There is no public release. See [Downloads](DOWNLOADS.md) for checksums and source-build instructions.
+
+## More from OSCILLUNE
+
+[ArpeggiGator](https://oscillune.github.io/ArpeggiGator/) · [SampleTERM](https://oscillune.github.io/SampleTERM/) · [EMUPLER-F](https://github.com/OSCILLUNE/emupler-f)
+
+[Write to OSCILLUNE](https://github.com/OSCILLUNE/hit-speed/issues/new) using this repository's access controls. Do not include private device or account details.
+
+[Source and asset terms](LICENSING.md) · [Third-party notices](THIRD-PARTY-NOTICES.md)

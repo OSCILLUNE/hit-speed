@@ -1,0 +1,6 @@
+PASS pause freeze/resume: start tick 484, resume end 695, distance 52970, 175 paused frames; no CD/SFX leakage
+PASS music mute retained across resume, engine peak 687
+PASS same course restart resets clock/distance/countdown, mute persists
+PASS exit to course selection without unlocking, mute persists
+PASS music can be enabled again without resetting elapsed race: 482 ticks
+PASS all pause paths

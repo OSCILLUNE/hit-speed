@@ -1,0 +1,58 @@
+[
+  {
+    "cdda_track": 2,
+    "original": "EMUPLER - Sunset Slot (Petarda V1).mp3",
+    "mp3_sha256": "e96439cd02e115e34700fed20ad1c6ba578aa4cdaeb3556241179f761232fc5d",
+    "sample_rate": 44100,
+    "channels": 2,
+    "sample_frames": 620235,
+    "duration_ms": 14064,
+    "pcm_sha256": "0663a74048f3e5204f663f346e02efeea3dd8e3b537b1745cb840a09fd95295a",
+    "source": "direct Petarda V1 synthesis, original 0.78 playback gain",
+    "synthesis_source_sha256": "2fb8cc0d3b48fbb125c7988378f7a909a49f775ab3ce1e943a6020b99a21139f"
+  },
+  {
+    "cdda_track": 3,
+    "original": "Last_Boss.mp3",
+    "mp3_sha256": "db7179dd09fdccc00fda607358d0041ee87faf7bdc48fc668875e434acbcc7f1",
+    "sample_rate": 44100,
+    "channels": 2,
+    "sample_frames": 5285376,
+    "duration_ms": 119850,
+    "pcm_sha256": "ec179905cce1fbd23dad98027c3a91757da9b738b818f93f56fd5fa4146da807",
+    "source": "owner-supplied original Gemini MP3, decoded without recoding, filtering or resampling"
+  },
+  {
+    "cdda_track": 4,
+    "original": "Over_The_Redline.mp3",
+    "mp3_sha256": "5ee305405d0461027ed94d6237f8d3e7651f3eb1267a0e127d4c1381e05078af",
+    "sample_rate": 44100,
+    "channels": 2,
+    "sample_frames": 2944512,
+    "duration_ms": 66769,
+    "pcm_sha256": "8ce2b647cac6b16f5c02b9f297678dd2723616b6ee6eca2106406ce3baed20fc",
+    "source": "owner-supplied original Gemini MP3, decoded without recoding, filtering or resampling"
+  },
+  {
+    "cdda_track": 5,
+    "original": "Twilight_Glide.mp3",
+    "mp3_sha256": "961f9af1220ba2950767c7641750e19c13fde954186e26d529ed64a11cf47da7",
+    "sample_rate": 44100,
+    "channels": 2,
+    "sample_frames": 5316480,
+    "duration_ms": 120555,
+    "pcm_sha256": "89658018df0a4203e33eb1f91478db262a938f2ee30f0d761e73d4558db3408d",
+    "source": "owner-supplied original Gemini MP3, decoded without recoding, filtering or resampling"
+  },
+  {
+    "cdda_track": 6,
+    "original": "Azure_Pursuit.mp3",
+    "mp3_sha256": "6857e0673fb6e99193e48aae30042c03cb10b1e33dd189d0f44d9f77c0441218",
+    "sample_rate": 44100,
+    "channels": 2,
+    "sample_frames": 4786560,
+    "duration_ms": 108539,
+    "pcm_sha256": "a8180b17f5f104c173bd46677d646837f14b132ede24f93482a3238170196492",
+    "source": "owner-supplied original Gemini MP3, decoded without recoding, filtering or resampling"
+  }
+]
