@@ -4,4 +4,6 @@ There is no public release. Authorized private collaborators can download [HIT S
 
 [5.19 expected SHA-256 checksums](docs/evidence/5.19-disc-sha256.txt) · [Installation](docs/USER-MANUAL.md) · [Rebuild](docs/BUILD.md)
 
+See the [ROM license](ROM-LICENSE.md) for permissions covering the exact unmodified image.
+
 No commercial disc image, emulator executable, firmware or BIOS is distributed here.

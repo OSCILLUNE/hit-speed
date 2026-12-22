@@ -14,7 +14,7 @@
 
 [User manual](docs/USER-MANUAL.md) · [Private QA build](game/HIT%20SPEED.chd) · [Build guide](docs/BUILD.md) · [Changelog](CHANGELOG.md)
 
-[Install](#installation) · [Screenshots](#screenshots) · [Controls](#controls) · [Download](#download) · [Credits and licensing](LICENSING.md)
+[Install](#installation) · [Screenshots](#screenshots) · [Controls](#controls) · [Download](#download) · [ROM license](ROM-LICENSE.md) · [Credits and licensing](LICENSING.md)
 
 **Support OSCILLUNE:** [Ko-fi](https://ko-fi.com/arpeggigator) · [GitHub Sponsors](https://github.com/sponsors/OSCILLUNE) · [YouTube](https://www.youtube.com/@OSCILLUNE)
 
@@ -83,7 +83,7 @@ See the [user manual](docs/USER-MANUAL.md) for menu controls, race modes and dec
 
 ## Download
 
-**[HIT SPEED 5.19 (.chd, 59.34 MB)](game/HIT%20SPEED.chd)** is available to authorized collaborators in this private repository. There is no public release. See [Downloads](DOWNLOADS.md) for checksums and source-build instructions.
+**[HIT SPEED 5.19 (.chd, 59.34 MB)](game/HIT%20SPEED.chd)** is available to authorized collaborators in this private repository. There is no public release. The identified disc is covered by the [ROM license](ROM-LICENSE.md). See [Downloads](DOWNLOADS.md) for checksums and source-build instructions.
 
 ## More from OSCILLUNE
 

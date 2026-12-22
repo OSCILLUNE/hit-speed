@@ -1,6 +1,6 @@
 # Licensing and credits
 
-HIT SPEED is an independent homebrew developed by OSCILLUNE. This private source checkout is not an open-source or asset redistribution grant; see [LICENSE](LICENSE). Public distribution requires a separate owner decision and review.
+HIT SPEED is an independent homebrew developed by OSCILLUNE. The [approved ROM license](ROM-LICENSE.md) allows free use and redistribution of the identified unmodified disc as part of or for use with EMUPLER. The [repository license](LICENSE) reserves all other rights; this is not an open-source grant. The repository and build are still in private review; no public release has been made.
 
 | Component | Evidence and scope |
 | --- | --- |
@@ -31,6 +31,6 @@ All six audio tracks are 44.1 kHz 16-bit stereo PCM on disc. Decoding the four M
 - [Google Terms of Service](https://policies.google.com/terms?hl=en) say Google does not claim ownership of original content generated using services that offer generation. Google’s own and third-party material remain distinct; this is not a blanket grant for third-party rights.
 - [Gemini Apps Help — generate music with Lyria](https://support.google.com/gemini/answer/16901237?hl=en-gb) documents saving outputs as MP3 or MP4 and sharing them. This establishes normal product features, not the exact generation process, recording date or clearance of any specific track.
 - The [OpenAI Europe Terms of Use](https://openai.com/en-GB/policies/eu-terms-of-use/) address ownership of Output as between the user and OpenAI, to the extent permitted by law, and distinguish third-party output. They do not prove exclusive ownership or replace independent clearance. Sunset Slot is identified in project records as Petarda V1’s original deterministic synthesis; its exact approval/source evidence is distinct from Gemini music.
-- This remains a private review snapshot. The [draft public ROM terms](docs/DRAFT-ROM-LICENSE.md) are not in force.
+- This remains a private review snapshot. The approved [ROM license](ROM-LICENSE.md) records the owner’s permissions; outstanding provenance and third-party checks do not change those permissions.
 
 Sony, PlayStation, AKAI and MPC Sample are names of their respective owners; compatibility descriptions do not imply endorsement. See [Third-party notices](THIRD-PARTY-NOTICES.md).
