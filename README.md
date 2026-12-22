@@ -16,7 +16,7 @@
 
 [Install](#installation) · [Screenshots](#screenshots) · [Controls](#controls) · [Download](#download) · [ROM license](ROM-LICENSE.md) · [Credits and licensing](LICENSING.md)
 
-**Support OSCILLUNE:** [Ko-fi](https://ko-fi.com/arpeggigator) · [GitHub Sponsors](https://github.com/sponsors/OSCILLUNE) · [YouTube](https://www.youtube.com/@OSCILLUNE)
+**Support OSCILLUNE:** [Ko-fi](https://ko-fi.com/oscillune) · [GitHub Sponsors](https://github.com/sponsors/OSCILLUNE) · [YouTube](https://www.youtube.com/@OSCILLUNE)
 
 </div>
 
