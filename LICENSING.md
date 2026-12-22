@@ -13,6 +13,8 @@ HIT SPEED is an independent homebrew developed by OSCILLUNE. The [approved ROM l
 | Barefoot Inferno beach soundtrack | On 2026-12-22 at 18:55:20 CET, the owner confirmed the audio in the supplied video.mp4 was theirs and generated in Gemini. The exact video and derived PCM are identified in the [private provenance record](docs/evidence/5.18-beach-audio-provenance.md). The generation conversation and applicable redistribution terms were not independently verified. |
 | OSCILLUNE branding and characters | Retained under the project’s private rights notice; no separate reuse permission is conveyed. |
 
+On 2026-12-22 at 19:20:16 CET the owner confirmed that they did not upload another person’s recordings, samples or stems when generating the Gemini music. See the [scoped input attestation](docs/evidence/5.19-gemini-audio-input-attestation.md). This does not cover the artwork or separately sourced Petarda V1 menu track.
+
 ## Disc audio manifest
 
 | CD track | Composition | Scene | Input used |
