@@ -68,6 +68,8 @@ The title and selection menus play “Sunset Slot.” The disc carries all six p
 2. On EMUPLER 0.2.0.67, copy it into `emupler/roms/psx/` on the SD card. Keep only the CHD visible in the PSX library, preserve your saves, then select **HIT SPEED**.
 3. On a desktop, open the CHD with a PSX emulator that supports multi-track CHD and CD-DA.
 
+**Handheld compatibility:** The project owner reports that HIT SPEED runs well on ArkOS on the R36S and compatible R36S-style handhelds.
+
 ## Controls
 
 | During play | Control |
