@@ -89,7 +89,7 @@ See the [user manual](docs/USER-MANUAL.md) for menu controls, race modes and dec
 
 ## More from OSCILLUNE
 
-[ArpeggiGator](https://oscillune.github.io/ArpeggiGator/) · [SampleTERM](https://oscillune.github.io/SampleTERM/) · [EMUPLER-F](https://github.com/OSCILLUNE/emupler-f)
+[ArpeggiGator](https://oscillune.github.io/ArpeggiGator/) · [SampleTERM](https://oscillune.github.io/SampleTERM/) · [EMUPLER-F](https://github.com/OSCILLUNE/emupler)
 
 [Write to OSCILLUNE](https://github.com/OSCILLUNE/hit-speed/issues/new) via GitHub Issues. Do not include private device or account details.
 
