@@ -12,7 +12,7 @@
 
 **HIT SPEED 5.19 · PlayStation disc image for use with EMUPLER**
 
-[User manual](docs/USER-MANUAL.md) · [Get the disc image](game/HIT%20SPEED.chd) · [Build guide](docs/BUILD.md) · [Changelog](CHANGELOG.md)
+[User manual](docs/USER-MANUAL.md) · [Downloads](DOWNLOADS.md) · [Download CHD](https://github.com/OSCILLUNE/hit-speed/releases/download/v5.19/HIT.SPEED.chd) · [Build guide](docs/BUILD.md) · [Changelog](CHANGELOG.md)
 
 [Install](#installation) · [Screenshots](#screenshots) · [Controls](#controls) · [Download](#download) · [ROM license](ROM-LICENSE.md) · [Credits and licensing](LICENSING.md)
 
@@ -64,7 +64,7 @@ The title and selection menus play “Sunset Slot.” The disc carries all six p
 
 ## Installation
 
-1. Download the [5.19 CHD](game/HIT%20SPEED.chd) and check its [SHA-256](docs/evidence/5.19-disc-sha256.txt).
+1. Download the [5.19 CHD](https://github.com/OSCILLUNE/hit-speed/releases/download/v5.19/HIT.SPEED.chd) and check its [SHA-256](docs/evidence/5.19-disc-sha256.txt).
 2. On EMUPLER 0.2.0.67, copy it into `emupler/roms/psx/` on the SD card. Keep only the CHD visible in the PSX library, preserve your saves, then select **HIT SPEED**.
 3. On a desktop, open the CHD with a PSX emulator that supports multi-track CHD and CD-DA.
 
@@ -85,7 +85,7 @@ See the [user manual](docs/USER-MANUAL.md) for menu controls, race modes and dec
 
 ## Download
 
-**[HIT SPEED 5.19 (.chd, 59.34 MB)](game/HIT%20SPEED.chd)** is the ready-to-play disc image. The [ROM license](ROM-LICENSE.md) allows free use and redistribution of the unmodified disc as part of or for use with EMUPLER with the notices retained. The source is provided for inspection; the audio masters are not included, so a standalone rebuild of the exact CHD is not possible from this checkout alone. See [Downloads](DOWNLOADS.md) for checksums.
+**[HIT SPEED 5.19 (.chd, 59.34 MB)](https://github.com/OSCILLUNE/hit-speed/releases/download/v5.19/HIT.SPEED.chd)** is the ready-to-play disc image. The [ROM license](ROM-LICENSE.md) allows free use and redistribution of the unmodified disc as part of or for use with EMUPLER with the notices retained. The source is provided for inspection; the audio masters are not included, so a standalone rebuild of the exact CHD is not possible from this checkout alone. See [Downloads](DOWNLOADS.md) for the license pack and checksums.
 
 ## More from OSCILLUNE
 
