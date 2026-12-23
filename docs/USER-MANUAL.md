@@ -2,11 +2,13 @@
 
 ## Launch
 
-1. Leave an existing EMUPLER installation and its saves untouched. Add only `HIT SPEED.chd` to the PSX library, typically `emupler/roms/psx/` on the SD card.
+HIT SPEED is included in [EMUPLER 0.2.0](https://github.com/OSCILLUNE/emupler/releases/tag/v0.2.0). If already installed, simply choose HIT SPEED from the PSX library. For a separate installation:
+
+1. Leave existing saves untouched. Do not install a duplicate CHD or CUE/BIN. Add only `HIT SPEED.chd` to the PSX library, typically `emupler/roms/psx/` on the SD card.
 2. Select the game from EMUPLER's PSX library. For a desktop PSX emulator, open the CHD directly if your emulator supports multi-track CHD/CD-DA.
 3. Press **Start** or **Cross** to leave the splash. The next press enters driver selection. Sunset Slot keeps playing across both screens; the splash-specific drive-away sound stops as soon as the splash is skipped.
 
-Use EMUPLER 0.2.0.67 or a compatible emulator with multi-track CHD and CD-DA support. Older builds may reject the image outright. Use the emulator's own trusted setup instructions for its requirements. This project does not distribute a firmware image or BIOS and has not certified booting a burned disc on stock hardware.
+Use current public EMUPLER 0.2.0 or a compatible emulator with multi-track CHD and CD-DA support. The earlier internal EMUPLER build 0.2.0.67 was the tested compatibility baseline; older builds may reject the image outright. Use the emulator's own trusted setup instructions for its requirements. This project does not distribute a firmware image or BIOS and has not certified booting a burned disc on stock hardware.
 
 ## Menus and controller
 
@@ -38,7 +40,7 @@ On an MPC Sample, use the mapping shown by **EMUPLER → Settings → Game Contr
 
 Red lights count down, then green and a higher beep signal **GO**. The race clock starts at green. Use the coloured markers on the single progress line to see gaps between you and your rivals. Brake before a tight turn and avoid driving through opponents: rear contact reduces speed and pushes the attacking car back.
 
-Courses 1–3 are timed chases, not finish-line races. The run freezes when time expires, then the departure and standings sequence shows the result. Course 4 has a fixed-distance finish and the actual winning driver celebrates after the race. Its soundtrack restarts for slower runs rather than leaving a long silent finish.
+Courses 1–4 are timed chases, not finish-line races. The run freezes when time expires, then the departure and standings sequence shows the result. Course 5 (Divine Intervention) has a fixed-distance finish and the actual winning driver celebrates after the race. Its soundtrack restarts for slower runs rather than leaving a long silent finish.
 
 Arrow around pickups, then press **Circle** or **R1** to activate a held item: pulse, mine, oil, turbo or pit crew. The nine OSCILLUNE capsules are separate collectibles. Complete the whole word to unlock the bonus trophy sequence.
 

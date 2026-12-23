@@ -64,8 +64,12 @@ The title and selection menus play “Sunset Slot.” The disc carries all six p
 
 ## Installation
 
+HIT SPEED is already included in [EMUPLER 0.2.0](https://github.com/OSCILLUNE/emupler/releases/tag/v0.2.0). If installed, select the game from the PSX library; no extra download is needed.
+
+For a separate installation:
+
 1. Download the [5.19 CHD](https://github.com/OSCILLUNE/hit-speed/releases/download/v5.19/HIT.SPEED.chd) and check its [SHA-256](docs/evidence/5.19-disc-sha256.txt).
-2. On EMUPLER 0.2.0.67, copy it into `emupler/roms/psx/` on the SD card. Keep only the CHD visible in the PSX library, preserve your saves, then select **HIT SPEED**.
+2. On EMUPLER, copy it into `emupler/roms/psx/` on the SD card. Do not install a duplicate CHD or CUE/BIN and do not overwrite existing saves, then select **HIT SPEED**.
 3. On a desktop, open the CHD with a PSX emulator that supports multi-track CHD and CD-DA.
 
 **Handheld compatibility:** The project owner reports that HIT SPEED runs well on ArkOS on the R36S and compatible R36S-style handhelds.

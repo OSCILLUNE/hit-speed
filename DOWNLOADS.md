@@ -8,7 +8,7 @@
 | [Download license ZIP](https://github.com/OSCILLUNE/hit-speed/releases/download/v5.19/HIT-SPEED-5.19-LICENSES.zip) | 4.59&nbsp;KB | ROM license, credits and applicable notices |
 | [Download SHA256SUMS.txt](https://github.com/OSCILLUNE/hit-speed/releases/download/v5.19/SHA256SUMS.txt) | 174&nbsp;B | SHA-256 for the disc image and license ZIP |
 
-Use EMUPLER 0.2.0.67 or a compatible multi-track CD-DA CHD emulator. Do not copy the archival CUE/BIN and CHD into the same ROM library. Preserve existing save states; compatibility with an older disc revision is not guaranteed.
+HIT SPEED is already included in [EMUPLER 0.2.0](https://github.com/OSCILLUNE/emupler/releases/tag/v0.2.0). Download the standalone CHD only if needed. The earlier internal EMUPLER build 0.2.0.67 introduced the tested compatibility baseline. Other emulators must support multi-track CHD/CD-DA. Do not install duplicate CHDs or CUE/BIN images or overwrite existing saves; compatibility with an older disc revision is not guaranteed.
 
 [Installation](docs/USER-MANUAL.md) · [Rebuild](docs/BUILD.md)
 
