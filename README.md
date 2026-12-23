@@ -95,7 +95,26 @@ See the [user manual](docs/USER-MANUAL.md) for menu controls, race modes and dec
 
 ## More from OSCILLUNE
 
-[ArpeggiGator](https://oscillune.github.io/ArpeggiGator/) · [SampleTERM](https://oscillune.github.io/SampleTERM/) · [EMUPLER](https://github.com/OSCILLUNE/emupler)
+<table>
+<tr>
+<td align="center" width="50%"><a href="https://oscillune.github.io/emupler/"><img src="https://raw.githubusercontent.com/OSCILLUNE/emupler/main/media/emupler-catalog-cover.png" height="180" alt="EMUPLER"></a></td>
+<td align="center" width="50%"><a href="https://oscillune.github.io/SampleTERM/"><img src="https://raw.githubusercontent.com/OSCILLUNE/SampleTERM/main/docs/assets/sampleterm-banner.webp" height="180" alt="SampleTERM"></a></td>
+</tr>
+<tr>
+<td align="center">Retro game launcher and media tools for the AKAI MPC Sample. Load ROMs directly from your SD card.</td>
+<td align="center">A real Bash shell and on-device SampleCHECK diagnostics for the AKAI MPC Sample.</td>
+</tr>
+<tr>
+<td align="center"><a href="https://oscillune.github.io/emupler/">Website ↗</a></td>
+<td align="center"><a href="https://oscillune.github.io/SampleTERM/">Website ↗</a></td>
+</tr>
+<tr>
+<td align="center"><a href="https://github.com/OSCILLUNE/emupler">GitHub ↗</a></td>
+<td align="center"><a href="https://github.com/OSCILLUNE/SampleTERM">GitHub ↗</a></td>
+</tr>
+</table>
+
+[ArpeggiGator](https://oscillune.github.io/ArpeggiGator/) · [Antonio](https://github.com/OSCILLUNE/atb#readme)
 
 [Write to OSCILLUNE](https://github.com/OSCILLUNE/hit-speed/issues/new) via GitHub Issues. Do not include private device or account details.
 
