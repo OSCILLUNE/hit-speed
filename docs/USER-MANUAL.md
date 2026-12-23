@@ -10,6 +10,8 @@ HIT SPEED is included in [EMUPLER 0.2.0](https://github.com/OSCILLUNE/emupler/re
 
 Use current public EMUPLER 0.2.0 or a compatible emulator with multi-track CHD and CD-DA support. The earlier internal EMUPLER build 0.2.0.67 was the tested compatibility baseline; older builds may reject the image outright. Use the emulator's own trusted setup instructions for its requirements. This project does not distribute a firmware image or BIOS and has not certified booting a burned disc on stock hardware.
 
+The project owner reports successful play on ArkOS on R36S-style handhelds and on iPhone and iPad using RetroArch with PCSX ReARMed. These reports do not establish compatibility with every hardware model.
+
 ## Menus and controller
 
 | Context | Input | Action |

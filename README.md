@@ -74,6 +74,8 @@ For a separate installation:
 
 **Handheld compatibility:** The project owner reports that HIT SPEED runs well on ArkOS on the R36S and compatible R36S-style handhelds.
 
+**Apple mobile compatibility:** The project owner reports that HIT SPEED runs on iPhone and iPad using RetroArch with the PCSX ReARMed core.
+
 ## Controls
 
 | During play | Control |
