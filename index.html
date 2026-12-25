@@ -1,0 +1,1098 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HIT SPEED v5.19 — Native PlayStation Homebrew Arcade Racer | OSCILLUNE</title>
+  <meta name="description" content="HIT SPEED v5.19 by OSCILLUNE: a native PlayStation homebrew arcade racer. Four drivers, five courses, nine on the grid, original soundtrack, low-poly racing, timed chases, and arcade items.">
+  <meta name="theme-color" content="#0a0b10">
+  <meta property="og:title" content="HIT SPEED v5.19 — OSCILLUNE">
+  <meta property="og:description" content="Native PlayStation homebrew arcade racer. Four drivers. Five courses. Nine on the grid.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="./assets/art/00-HIT-SPEED-hero.jpeg">
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body id="top">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header class="site-header">
+    <div class="kerb-strip" aria-hidden="true"></div>
+    <div class="wrap header-inner">
+      <div class="brand-cluster">
+        <a class="studio-link" href="https://oscillune.github.io/" target="_blank" rel="noopener noreferrer">OSCILLUNE</a>
+        <span class="brand-sep" aria-hidden="true">/</span>
+        <a class="game-wordmark" href="#top">HIT SPEED</a>
+        <span class="version-pill">v5.19</span>
+      </div>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation menu">
+        <span class="nav-toggle-bars" aria-hidden="true"></span>
+        <span class="nav-toggle-text">MENU</span>
+      </button>
+
+      <nav id="primary-nav" class="primary-nav" aria-label="Primary navigation">
+        <a href="#drivers">Drivers</a>
+        <a href="#courses">Courses</a>
+        <a href="#gallery">320×240 Captures</a>
+        <a href="#play">Controls &amp; Download</a>
+        <a class="nav-cta" href="https://github.com/OSCILLUNE/hit-speed/releases/download/v5.19/HIT.SPEED.chd">Download CHD</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- SECTION 1: HERO -->
+    <section class="hero-section" aria-labelledby="hero-title">
+      <div class="wrap hero-grid">
+        <figure class="art-stage hero-stage">
+          <div class="media-bar">
+            <span class="media-tag media-tag--promo">Promotional Key Artwork</span>
+            <button
+              class="zoom-btn"
+              type="button"
+              data-lightbox
+              data-src="./assets/art/00-HIT-SPEED-hero.jpeg"
+              data-title="HIT SPEED — Key Artwork"
+              data-kind="Promotional Artwork"
+              data-meta="00-HIT-SPEED-hero.jpeg · 2304×1728 JPEG · Not in-game footage"
+              aria-label="Inspect HIT SPEED promotional hero artwork at full size"
+            >Full View</button>
+          </div>
+          <div class="art-frame art-frame--4x3">
+            <img
+              src="./assets/art/00-HIT-SPEED-hero.jpeg"
+              alt="HIT SPEED promotional hero artwork featuring ArpeggiGator, SampleTERM, EMUPLER, and Magaretto with their four vehicles lined up on a sunset racing grid"
+              width="2304"
+              height="1728"
+              fetchpriority="high"
+              decoding="async"
+              data-lightbox
+              data-src="./assets/art/00-HIT-SPEED-hero.jpeg"
+              data-title="HIT SPEED — Key Artwork"
+              data-kind="Promotional Artwork"
+              data-meta="00-HIT-SPEED-hero.jpeg · 2304×1728 JPEG · Not in-game footage"
+            >
+          </div>
+        </figure>
+
+        <div class="hero-copy">
+          <div class="eyebrow-row">
+            <span class="eyebrow">Native PlayStation Homebrew</span>
+            <span class="version-badge">BUILD v5.19</span>
+          </div>
+
+          <h1 id="hero-title" class="hero-title">HIT SPEED</h1>
+
+          <p class="hero-tagline">Four drivers. Five courses. Nine on the grid.</p>
+
+          <p class="hero-lead">
+            An original PlayStation homebrew arcade racer from <strong>OSCILLUNE</strong> built around crisp low-poly racing, an original soundtrack, timed chases, and arcade items.
+          </p>
+
+          <dl class="hero-telemetry" aria-label="Game highlights">
+            <div class="telemetry-cell">
+              <dt>Drivers</dt>
+              <dd>4</dd>
+            </div>
+            <div class="telemetry-cell">
+              <dt>Courses</dt>
+              <dd>5</dd>
+            </div>
+            <div class="telemetry-cell">
+              <dt>Grid</dt>
+              <dd>9 Cars</dd>
+            </div>
+            <div class="telemetry-cell">
+              <dt>CHD Image</dt>
+              <dd>59.34 MB</dd>
+            </div>
+          </dl>
+
+          <div class="cta-group">
+            <a class="btn btn--primary" href="https://github.com/OSCILLUNE/hit-speed/releases/download/v5.19/HIT.SPEED.chd">
+              <span class="btn-label">Download CHD</span>
+              <span class="btn-sub">v5.19 · 59.34 MB</span>
+            </a>
+            <a class="btn btn--cyan" href="https://github.com/OSCILLUNE/hit-speed/blob/main/docs/USER-MANUAL.md" target="_blank" rel="noopener noreferrer">
+              User Manual
+            </a>
+            <a class="btn btn--steel" href="https://github.com/OSCILLUNE/hit-speed" target="_blank" rel="noopener noreferrer">
+              GitHub
+            </a>
+          </div>
+
+          <ul class="hero-quicklinks">
+            <li><a href="https://github.com/OSCILLUNE/hit-speed/blob/main/DOWNLOADS.md" target="_blank" rel="noopener noreferrer">Downloads, Checksums &amp; License Bundle</a></li>
+            <li><a href="https://github.com/OSCILLUNE/hit-speed/blob/main/ROM-LICENSE.md" target="_blank" rel="noopener noreferrer">ROM License</a></li>
+            <li><a href="https://github.com/OSCILLUNE/hit-speed/blob/main/src/game.c" target="_blank" rel="noopener noreferrer">Inspect <code>src/game.c</code></a></li>
+          </ul>
+
+          <p class="hero-footnote">
+            Already bundled in <a href="https://oscillune.github.io/emupler/" target="_blank" rel="noopener noreferrer"><strong>EMUPLER 0.2.0</strong></a>. Free for all normal use — no popups, accounts, or commercial ROMs.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <div class="checker-divider" aria-hidden="true"></div>
+
+    <!-- SECTION 2: CHOOSE YOUR DRIVER -->
+    <section id="drivers" class="page-section" aria-labelledby="drivers-heading">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="section-kicker">01 // STARTING GRID</div>
+          <h2 id="drivers-heading" class="section-title">CHOOSE YOUR DRIVER</h2>
+          <p class="section-intro">
+            Four OSCILLUNE drivers. Four personalities. Eight rivals. One winner.
+          </p>
+        </div>
+
+
+        <div class="drivers-grid">
+          <!-- DRIVER 1: ArpeggiGator / Bombardino GT -->
+          <article class="driver-card driver-card--gator">
+            <div class="card-topbar">
+              <span class="card-num">DRIVER 01</span>
+              <span class="flavor-tag">ROTATOR ENGINE</span>
+            </div>
+
+            <figure class="driver-art-block">
+              <div class="media-bar">
+                <span class="media-tag media-tag--promo">Promotional Driver Card</span>
+                <button
+                  class="zoom-btn"
+                  type="button"
+                  data-lightbox
+                  data-src="./assets/art/01-ArpeggiGator-Bombardino-GT.jpeg"
+                  data-title="ArpeggiGator — Bombardino GT"
+                  data-kind="Promotional Artwork"
+                  data-meta="01-ArpeggiGator-Bombardino-GT.jpeg · 2304×1728 JPEG"
+                >Full View</button>
+              </div>
+              <div class="art-frame art-frame--4x3">
+                <img
+                  src="./assets/art/01-ArpeggiGator-Bombardino-GT.jpeg"
+                  alt="Promotional driver card for ArpeggiGator and the acid-green Bombardino GT"
+                  width="2304"
+                  height="1728"
+                  loading="lazy"
+                  decoding="async"
+                  data-lightbox
+                  data-src="./assets/art/01-ArpeggiGator-Bombardino-GT.jpeg"
+                  data-title="ArpeggiGator — Bombardino GT"
+                  data-kind="Promotional Artwork"
+                  data-meta="01-ArpeggiGator-Bombardino-GT.jpeg · 2304×1728 JPEG"
+                >
+              </div>
+            </figure>
+
+            <div class="driver-body">
+              <div class="driver-id-row">
+                <div>
+                  <h3 class="driver-name">ArpeggiGator</h3>
+                  <p class="vehicle-name">Bombardino GT</p>
+                </div>
+              </div>
+
+              <p class="driver-desc">
+                ArpeggiGator lives for the rhythm of a race. Calm behind the wheel, he finds a groove in the corners and lets Bombardino GT sing on the straights. Every overtake is another note in his perfect lap.
+              </p>
+
+
+              <div class="origin-box">
+                <span class="origin-kicker">Originating OSCILLUNE Project</span>
+                <p class="origin-desc">
+                  <a class="origin-brand origin-brand--arp" href="https://oscillune.github.io/ArpeggiGator/" target="_blank" rel="noopener noreferrer"><strong>Arpeggi<span>Gator</span></strong></a> — Nine musical engines for AKAI MPC Sample, from arpeggios to generative grooves.
+                </p>
+                <div class="origin-links">
+                  <a href="https://oscillune.github.io/ArpeggiGator/" target="_blank" rel="noopener noreferrer">Project Site</a>
+                  <a href="https://github.com/OSCILLUNE/ArpeggiGator" target="_blank" rel="noopener noreferrer">GitHub</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- DRIVER 2: SampleTERM / ROOT CLI -->
+          <article class="driver-card driver-card--term">
+            <div class="card-topbar">
+              <span class="card-num">DRIVER 02</span>
+              <span class="flavor-tag">HEAVY PAYLOAD</span>
+            </div>
+
+            <figure class="driver-art-block">
+              <div class="media-bar">
+                <span class="media-tag media-tag--promo">Promotional Driver Card</span>
+                <button
+                  class="zoom-btn"
+                  type="button"
+                  data-lightbox
+                  data-src="./assets/art/04-SampleTERM-ROOT-CLI.jpeg"
+                  data-title="SampleTERM — ROOT CLI"
+                  data-kind="Promotional Artwork"
+                  data-meta="04-SampleTERM-ROOT-CLI.jpeg · 2304×1728 JPEG"
+                >Full View</button>
+              </div>
+              <div class="art-frame art-frame--4x3">
+                <img
+                  src="./assets/art/04-SampleTERM-ROOT-CLI.jpeg"
+                  alt="Promotional driver card for SampleTERM and the dark-blue ROOT CLI van"
+                  width="2304"
+                  height="1728"
+                  loading="lazy"
+                  decoding="async"
+                  data-lightbox
+                  data-src="./assets/art/04-SampleTERM-ROOT-CLI.jpeg"
+                  data-title="SampleTERM — ROOT CLI"
+                  data-kind="Promotional Artwork"
+                  data-meta="04-SampleTERM-ROOT-CLI.jpeg · 2304×1728 JPEG"
+                >
+              </div>
+            </figure>
+
+            <div class="driver-body">
+              <div class="driver-id-row">
+                <div>
+                  <h3 class="driver-name">SampleTERM</h3>
+                  <p class="vehicle-name">ROOT CLI</p>
+                </div>
+              </div>
+
+              <p class="driver-desc">
+                SampleTERM is the quiet engineer of the grid. Methodical, resourceful and unfazed by chaos, he treats every obstacle as a problem to solve. ROOT CLI is his trusty companion, and he never gives up on a bad run.
+              </p>
+
+
+              <div class="origin-box">
+                <span class="origin-kicker">Originating OSCILLUNE Project</span>
+                <p class="origin-desc">
+                  <a class="origin-brand origin-brand--term" href="https://oscillune.github.io/SampleTERM/" target="_blank" rel="noopener noreferrer"><strong>Sample<span>TERM</span></strong></a> — Linux terminal and on-device SampleCHECK diagnostics for AKAI MPC Sample.
+                </p>
+                <div class="origin-links">
+                  <a href="https://oscillune.github.io/SampleTERM/" target="_blank" rel="noopener noreferrer">Project Site</a>
+                  <a href="https://github.com/OSCILLUNE/SampleTERM" target="_blank" rel="noopener noreferrer">GitHub</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- DRIVER 3: EMUPLER / HEADCOMPAT -->
+          <article class="driver-card driver-card--emu">
+            <div class="card-topbar">
+              <span class="card-num">DRIVER 03</span>
+              <span class="flavor-tag">EMU LAUNCH</span>
+            </div>
+
+            <figure class="driver-art-block">
+              <div class="media-bar">
+                <span class="media-tag media-tag--promo">Promotional Driver Card</span>
+                <button
+                  class="zoom-btn"
+                  type="button"
+                  data-lightbox
+                  data-src="./assets/art/02-EMUPLER-HEADCOMPAT.jpeg"
+                  data-title="EMUPLER — HEADCOMPAT"
+                  data-kind="Promotional Artwork"
+                  data-meta="02-EMUPLER-HEADCOMPAT.jpeg · 2304×1728 JPEG"
+                >Full View</button>
+              </div>
+              <div class="art-frame art-frame--4x3">
+                <img
+                  src="./assets/art/02-EMUPLER-HEADCOMPAT.jpeg"
+                  alt="Promotional driver card for EMUPLER and the orange HEADCOMPAT roadster"
+                  width="2304"
+                  height="1728"
+                  loading="lazy"
+                  decoding="async"
+                  data-lightbox
+                  data-src="./assets/art/02-EMUPLER-HEADCOMPAT.jpeg"
+                  data-title="EMUPLER — HEADCOMPAT"
+                  data-kind="Promotional Artwork"
+                  data-meta="02-EMUPLER-HEADCOMPAT.jpeg · 2304×1728 JPEG"
+                >
+              </div>
+            </figure>
+
+            <div class="driver-body">
+              <div class="driver-id-row">
+                <div>
+                  <h3 class="driver-name">EMUPLER</h3>
+                  <p class="vehicle-name">HEADCOMPAT</p>
+                </div>
+              </div>
+
+              <p class="driver-desc">
+                After one too many licence audits and complaints about low FPS, EMUPLER quit his corporate job and blew his savings on HEADCOMPAT. Everyone kept saying, “It doesn’t fly.” He was never sure whether they meant him or the emulator. So now he drives.
+              </p>
+
+
+              <div class="origin-box">
+                <span class="origin-kicker">Originating OSCILLUNE Project</span>
+                <p class="origin-desc">
+                  <a class="origin-brand origin-brand--emu" href="https://oscillune.github.io/emupler/" target="_blank" rel="noopener noreferrer"><strong><span>EMU</span>PLER</strong></a> — Retro gaming launcher and media tools for AKAI MPC Sample.
+                </p>
+                <div class="origin-links">
+                  <a href="https://oscillune.github.io/emupler/" target="_blank" rel="noopener noreferrer">Project Site</a>
+                  <a href="https://github.com/OSCILLUNE/emupler" target="_blank" rel="noopener noreferrer">GitHub</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- DRIVER 4: Magaretto / SUCKER-2 -->
+          <article class="driver-card driver-card--maga">
+            <div class="card-topbar">
+              <span class="card-num">DRIVER 04</span>
+              <span class="flavor-tag">DUST FREE TURBO</span>
+            </div>
+
+            <figure class="driver-art-block">
+              <div class="media-bar">
+                <span class="media-tag media-tag--promo">Promotional Driver Card</span>
+                <button
+                  class="zoom-btn"
+                  type="button"
+                  data-lightbox
+                  data-src="./assets/art/03-Magaretto-SUCKER-2.jpeg"
+                  data-title="Magaretto — SUCKER-2"
+                  data-kind="Promotional Artwork"
+                  data-meta="03-Magaretto-SUCKER-2.jpeg · 2304×1728 JPEG"
+                >Full View</button>
+              </div>
+              <div class="art-frame art-frame--4x3">
+                <img
+                  src="./assets/art/03-Magaretto-SUCKER-2.jpeg"
+                  alt="Promotional driver card for Magaretto and the hot-pink SUCKER-2 roadster"
+                  width="2304"
+                  height="1728"
+                  loading="lazy"
+                  decoding="async"
+                  data-lightbox
+                  data-src="./assets/art/03-Magaretto-SUCKER-2.jpeg"
+                  data-title="Magaretto — SUCKER-2"
+                  data-kind="Promotional Artwork"
+                  data-meta="03-Magaretto-SUCKER-2.jpeg · 2304×1728 JPEG"
+                >
+              </div>
+            </figure>
+
+            <div class="driver-body">
+              <div class="driver-id-row">
+                <div>
+                  <h3 class="driver-name">Magaretto</h3>
+                  <p class="vehicle-name">SUCKER-2</p>
+                </div>
+              </div>
+
+              <p class="driver-desc">
+                Three things drive Magaretto absolutely mad: dust, being told she’s wrong, and not being the centre of attention. Magaretto always wins. Just ask her.
+              </p>
+
+
+              <div class="origin-box">
+                <span class="origin-kicker">Originating OSCILLUNE Character</span>
+                <p class="origin-desc">
+                  <strong class="origin-brand origin-brand--maga">Magaretto</strong> — Original retro game character. Her standalone project remains private.
+                </p>
+                <div class="origin-links">
+                  <span class="private-pill">Private project · No public link or download</span>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <div class="checker-divider" aria-hidden="true"></div>
+
+    <!-- SECTION 3: DRIVE THE ROUTE -->
+    <section id="courses" class="page-section" aria-labelledby="courses-heading">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="section-kicker">02 // FIVE-STAGE TOUR</div>
+          <h2 id="courses-heading" class="section-title">DRIVE THE ROUTE</h2>
+          <p class="section-intro">
+            Five courses, eight rivals and one big trophy. Lead the pack when the timer runs out in the first four stages, then cross the finish line first in the finale.
+          </p>
+        </div>
+
+        <div class="route-hud-banner" aria-label="Route structure and bonus trophy">
+          <div class="route-rule">
+            <span class="rule-badge rule-badge--chase">STAGES 01–04</span>
+            <span><strong>Timed Chases</strong> — Be in first place when the timer runs out.</span>
+          </div>
+          <div class="route-rule">
+            <span class="rule-badge rule-badge--finale">STAGE 05</span>
+            <span><strong>Finish-Line Race</strong> — Cross the finish line first after the fiery terrain, Moondust Area and Vaporwave Heaven.</span>
+          </div>
+          <div class="route-rule route-rule--letters">
+            <div class="letter-strip" aria-label="Collect all nine OSCILLUNE letters">
+              <span>O</span><span>S</span><span>C</span><span>I</span><span>L</span><span>L</span><span>U</span><span>N</span><span>E</span>
+            </div>
+            <span>Collect all <strong>9 letters</strong> to unlock the bonus trophy.</span>
+          </div>
+        </div>
+
+        <div class="courses-stack">
+          <!-- COURSE 1: MUDDY HORIZON -->
+          <article class="course-card">
+            <div class="course-header">
+              <div class="course-title-group">
+                <span class="course-num">STAGE 01</span>
+                <h3 class="course-name course-name--muddy"><span class="course-tone-first">MUDDY</span> <span class="course-tone-second">HORIZON</span></h3>
+              </div>
+              <div class="course-badges">
+                <span class="mode-pill mode-pill--chase">Timed Chase</span>
+                <span class="car-pill">Featured: HEADCOMPAT</span>
+              </div>
+            </div>
+
+            <div class="course-grid">
+              <figure class="course-art-col">
+                <div class="media-bar">
+                  <span class="media-tag media-tag--promo">Promotional Course Artwork</span>
+                  <button
+                    class="zoom-btn"
+                    type="button"
+                    data-lightbox
+                    data-src="./assets/art/13-ART-Muddy-Horizon.jpeg"
+                    data-title="Course 01 — Muddy Horizon"
+                    data-kind="Promotional Course Artwork"
+                    data-meta="13-ART-Muddy-Horizon.jpeg · 2720×1530 JPEG"
+                  >Full View</button>
+                </div>
+                <div class="art-frame art-frame--16x9">
+                  <img
+                    src="./assets/art/13-ART-Muddy-Horizon.jpeg"
+                    alt="Promotional course artwork for Muddy Horizon featuring HEADCOMPAT splashing through golden-hour mud"
+                    width="2688"
+                    height="1512"
+                    loading="lazy"
+                    decoding="async"
+                    data-lightbox
+                    data-src="./assets/art/13-ART-Muddy-Horizon.jpeg"
+                    data-title="Course 01 — Muddy Horizon"
+                    data-kind="Promotional Course Artwork"
+                    data-meta="13-ART-Muddy-Horizon.jpeg · 2720×1530 JPEG"
+                  >
+                </div>
+              </figure>
+
+              <div class="course-info-col">
+                <p class="course-desc">
+                  Forget the car wash. This is the only race where a filthy windshield counts as a souvenir. If you see eight clouds of mud in front of you, you have a problem.
+                </p>
+
+                <figure class="course-native-box">
+                  <div class="media-bar media-bar--compact">
+                    <span class="media-tag media-tag--native">Authentic 320×240 Capture</span>
+                    <button
+                      class="zoom-btn"
+                      type="button"
+                      data-lightbox
+                      data-pixel="true"
+                      data-src="./assets/screenshots/01-Muddy-Horizon.png"
+                      data-title="Course 01 — Muddy Horizon (Authentic Gameplay)"
+                      data-kind="Authentic 320×240 Capture (v5.19)"
+                      data-meta="01-Muddy-Horizon.png · Native 320×240 PNG"
+                    >Inspect</button>
+                  </div>
+                  <div class="native-frame">
+                    <img
+                      src="./assets/screenshots/01-Muddy-Horizon.png"
+                      alt="Authentic 320x240 v5.19 PlayStation gameplay screenshot of Muddy Horizon"
+                      width="320"
+                      height="240"
+                      loading="lazy"
+                      decoding="async"
+                      class="pixel-art"
+                      data-lightbox
+                      data-pixel="true"
+                      data-src="./assets/screenshots/01-Muddy-Horizon.png"
+                      data-title="Course 01 — Muddy Horizon (Authentic Gameplay)"
+                      data-kind="Authentic 320×240 Capture (v5.19)"
+                      data-meta="01-Muddy-Horizon.png · Native 320×240 PNG"
+                    >
+                  </div>
+                </figure>
+              </div>
+            </div>
+          </article>
+
+          <!-- COURSE 2: RAIN IN THE NEON CITY -->
+          <article class="course-card">
+            <div class="course-header">
+              <div class="course-title-group">
+                <span class="course-num">STAGE 02</span>
+                <h3 class="course-name course-name--rain"><span class="course-tone-first">RAIN IN THE</span> <span class="course-tone-second">NEON CITY</span></h3>
+              </div>
+              <div class="course-badges">
+                <span class="mode-pill mode-pill--chase">Timed Chase</span>
+                <span class="car-pill">Featured: SUCKER-2</span>
+              </div>
+            </div>
+
+            <div class="course-grid">
+              <figure class="course-art-col">
+                <div class="media-bar">
+                  <span class="media-tag media-tag--promo">Promotional Course Artwork</span>
+                  <button
+                    class="zoom-btn"
+                    type="button"
+                    data-lightbox
+                    data-src="./assets/art/14-ART-Rain-in-the-Neon-City.jpeg"
+                    data-title="Course 02 — Rain in the Neon City"
+                    data-kind="Promotional Course Artwork"
+                    data-meta="14-ART-Rain-in-the-Neon-City.jpeg · 2720×1530 JPEG"
+                  >Full View</button>
+                </div>
+                <div class="art-frame art-frame--16x9">
+                  <img
+                    src="./assets/art/14-ART-Rain-in-the-Neon-City.jpeg"
+                    alt="Promotional course artwork for Rain in the Neon City featuring SUCKER-2 cornering through a wet night metropolis"
+                    width="2688"
+                    height="1512"
+                    loading="lazy"
+                    decoding="async"
+                    data-lightbox
+                    data-src="./assets/art/14-ART-Rain-in-the-Neon-City.jpeg"
+                    data-title="Course 02 — Rain in the Neon City"
+                    data-kind="Promotional Course Artwork"
+                    data-meta="14-ART-Rain-in-the-Neon-City.jpeg · 2720×1530 JPEG"
+                  >
+                </div>
+              </figure>
+
+              <div class="course-info-col">
+                <p class="course-desc">
+                  Tonight’s forecast: 100% chance of questionable driving decisions. The asphalt has the grip of a wet bar of soap, and the neon lights are not going to help you brake. Try leaving the puddles to your rivals.
+                </p>
+
+                <figure class="course-native-box">
+                  <div class="media-bar media-bar--compact">
+                    <span class="media-tag media-tag--native">Authentic 320×240 Capture</span>
+                    <button
+                      class="zoom-btn"
+                      type="button"
+                      data-lightbox
+                      data-pixel="true"
+                      data-src="./assets/screenshots/02-Rain-in-the-Neon-City.png"
+                      data-title="Course 02 — Rain in the Neon City (Authentic Gameplay)"
+                      data-kind="Authentic 320×240 Capture (v5.19)"
+                      data-meta="02-Rain-in-the-Neon-City.png · Native 320×240 PNG"
+                    >Inspect</button>
+                  </div>
+                  <div class="native-frame">
+                    <img
+                      src="./assets/screenshots/02-Rain-in-the-Neon-City.png"
+                      alt="Authentic 320x240 v5.19 PlayStation gameplay screenshot of Rain in the Neon City"
+                      width="320"
+                      height="240"
+                      loading="lazy"
+                      decoding="async"
+                      class="pixel-art"
+                      data-lightbox
+                      data-pixel="true"
+                      data-src="./assets/screenshots/02-Rain-in-the-Neon-City.png"
+                      data-title="Course 02 — Rain in the Neon City (Authentic Gameplay)"
+                      data-kind="Authentic 320×240 Capture (v5.19)"
+                      data-meta="02-Rain-in-the-Neon-City.png · Native 320×240 PNG"
+                    >
+                  </div>
+                </figure>
+              </div>
+            </div>
+          </article>
+
+          <!-- COURSE 3: WHITE LINE -->
+          <article class="course-card">
+            <div class="course-header">
+              <div class="course-title-group">
+                <span class="course-num">STAGE 03</span>
+                <h3 class="course-name course-name--white"><span class="course-tone-first">WHITE</span> <span class="course-tone-second">LINE</span></h3>
+              </div>
+              <div class="course-badges">
+                <span class="mode-pill mode-pill--chase">Timed Chase</span>
+                <span class="car-pill">Featured: ROOT CLI</span>
+              </div>
+            </div>
+
+            <div class="course-grid">
+              <figure class="course-art-col">
+                <div class="media-bar">
+                  <span class="media-tag media-tag--promo">Promotional Course Artwork</span>
+                  <button
+                    class="zoom-btn"
+                    type="button"
+                    data-lightbox
+                    data-src="./assets/art/15-ART-White-Line.jpeg"
+                    data-title="Course 03 — White Line"
+                    data-kind="Promotional Course Artwork"
+                    data-meta="15-ART-White-Line.jpeg · 2720×1530 JPEG"
+                  >Full View</button>
+                </div>
+                <div class="art-frame art-frame--16x9">
+                  <img
+                    src="./assets/art/15-ART-White-Line.jpeg"
+                    alt="Promotional course artwork for White Line featuring ROOT CLI drifting along snowy mountain roads"
+                    width="2688"
+                    height="1512"
+                    loading="lazy"
+                    decoding="async"
+                    data-lightbox
+                    data-src="./assets/art/15-ART-White-Line.jpeg"
+                    data-title="Course 03 — White Line"
+                    data-kind="Promotional Course Artwork"
+                    data-meta="15-ART-White-Line.jpeg · 2720×1530 JPEG"
+                  >
+                </div>
+              </figure>
+
+              <div class="course-info-col">
+                <p class="course-desc">
+                  Winter tyres? Nobody told the pit crew. The mountain is cold, the road is slippery, and your rivals are in a hurry. The snowmen definitely did not sign up to be spectators.
+                </p>
+
+                <figure class="course-native-box">
+                  <div class="media-bar media-bar--compact">
+                    <span class="media-tag media-tag--native">Authentic 320×240 Capture</span>
+                    <button
+                      class="zoom-btn"
+                      type="button"
+                      data-lightbox
+                      data-pixel="true"
+                      data-src="./assets/screenshots/03-White-Line.png"
+                      data-title="Course 03 — White Line (Authentic Gameplay)"
+                      data-kind="Authentic 320×240 Capture (v5.19)"
+                      data-meta="03-White-Line.png · Native 320×240 PNG"
+                    >Inspect</button>
+                  </div>
+                  <div class="native-frame">
+                    <img
+                      src="./assets/screenshots/03-White-Line.png"
+                      alt="Authentic 320x240 v5.19 PlayStation gameplay screenshot of White Line"
+                      width="320"
+                      height="240"
+                      loading="lazy"
+                      decoding="async"
+                      class="pixel-art"
+                      data-lightbox
+                      data-pixel="true"
+                      data-src="./assets/screenshots/03-White-Line.png"
+                      data-title="Course 03 — White Line (Authentic Gameplay)"
+                      data-kind="Authentic 320×240 Capture (v5.19)"
+                      data-meta="03-White-Line.png · Native 320×240 PNG"
+                    >
+                  </div>
+                </figure>
+              </div>
+            </div>
+          </article>
+
+          <!-- COURSE 4: BAREFOOT INFERNO -->
+          <article class="course-card">
+            <div class="course-header">
+              <div class="course-title-group">
+                <span class="course-num">STAGE 04</span>
+                <h3 class="course-name course-name--barefoot"><span class="course-tone-first">BAREFOOT</span> <span class="course-tone-second">INFERNO</span></h3>
+              </div>
+              <div class="course-badges">
+                <span class="mode-pill mode-pill--chase">Timed Chase</span>
+                <span class="car-pill">Featured: BOMBARDINO GT</span>
+              </div>
+            </div>
+
+            <div class="course-grid">
+              <figure class="course-art-col">
+                <div class="media-bar">
+                  <span class="media-tag media-tag--promo">Promotional Course Artwork</span>
+                  <button
+                    class="zoom-btn"
+                    type="button"
+                    data-lightbox
+                    data-src="./assets/art/16-ART-Barefoot-Inferno.jpeg"
+                    data-title="Course 04 — Barefoot Inferno"
+                    data-kind="Promotional Course Artwork"
+                    data-meta="16-ART-Barefoot-Inferno.jpeg · 2720×1530 JPEG"
+                  >Full View</button>
+                </div>
+                <div class="art-frame art-frame--16x9">
+                  <img
+                    src="./assets/art/16-ART-Barefoot-Inferno.jpeg"
+                    alt="Promotional course artwork for Barefoot Inferno featuring Bombardino GT speeding along a sunny coastal road with palms, sand, ocean, and volcano"
+                    width="2688"
+                    height="1512"
+                    loading="lazy"
+                    decoding="async"
+                    data-lightbox
+                    data-src="./assets/art/16-ART-Barefoot-Inferno.jpeg"
+                    data-title="Course 04 — Barefoot Inferno"
+                    data-kind="Promotional Course Artwork"
+                    data-meta="16-ART-Barefoot-Inferno.jpeg · 2720×1530 JPEG"
+                  >
+                </div>
+              </figure>
+
+              <div class="course-info-col">
+                <p class="course-desc">
+                  Welcome to the worst beach holiday ever. You have palm trees, a volcano and eight rivals trying to ruin your tan. Save the flip-flops for the victory party.
+                </p>
+
+                <figure class="course-native-box">
+                  <div class="media-bar media-bar--compact">
+                    <span class="media-tag media-tag--native">Authentic 320×240 Capture</span>
+                    <button
+                      class="zoom-btn"
+                      type="button"
+                      data-lightbox
+                      data-pixel="true"
+                      data-src="./assets/screenshots/04-Barefoot-Inferno.png"
+                      data-title="Course 04 — Barefoot Inferno (Authentic Gameplay)"
+                      data-kind="Authentic 320×240 Capture (v5.19)"
+                      data-meta="04-Barefoot-Inferno.png · Native 320×240 PNG"
+                    >Inspect</button>
+                  </div>
+                  <div class="native-frame">
+                    <img
+                      src="./assets/screenshots/04-Barefoot-Inferno.png"
+                      alt="Authentic 320x240 v5.19 PlayStation gameplay screenshot of Barefoot Inferno"
+                      width="320"
+                      height="240"
+                      loading="lazy"
+                      decoding="async"
+                      class="pixel-art"
+                      data-lightbox
+                      data-pixel="true"
+                      data-src="./assets/screenshots/04-Barefoot-Inferno.png"
+                      data-title="Course 04 — Barefoot Inferno (Authentic Gameplay)"
+                      data-kind="Authentic 320×240 Capture (v5.19)"
+                      data-meta="04-Barefoot-Inferno.png · Native 320×240 PNG"
+                    >
+                  </div>
+                </figure>
+              </div>
+            </div>
+          </article>
+
+          <!-- COURSE 5: DIVINE INTERVENTION -->
+          <article class="course-card course-card--finale">
+            <div class="course-header">
+              <div class="course-title-group">
+                <span class="course-num">STAGE 05</span>
+                <h3 class="course-name course-name--divine"><span class="course-tone-first">DIVINE</span> <span class="course-tone-second">INTERVENTION</span></h3>
+              </div>
+              <div class="course-badges">
+                <span class="mode-pill mode-pill--finale">Finish-Line Race</span>
+                <span class="car-pill">Featured: BOMBARDINO GT</span>
+              </div>
+            </div>
+
+            <div class="course-grid">
+              <figure class="course-art-col">
+                <div class="media-bar">
+                  <span class="media-tag media-tag--promo">Promotional Course Artwork</span>
+                  <button
+                    class="zoom-btn"
+                    type="button"
+                    data-lightbox
+                    data-src="./assets/art/17-ART-Divine-Intervention.jpeg"
+                    data-title="Course 05 — Divine Intervention"
+                    data-kind="Promotional Course Artwork"
+                    data-meta="17-ART-Divine-Intervention.jpeg · 2720×1530 JPEG"
+                  >Full View</button>
+                </div>
+                <div class="art-frame art-frame--16x9">
+                  <img
+                    src="./assets/art/17-ART-Divine-Intervention.jpeg"
+                    alt="Promotional course artwork for Divine Intervention featuring Bombardino GT firing exhaust flames between volcanic lava and a purple vaporwave grid"
+                    width="2688"
+                    height="1512"
+                    loading="lazy"
+                    decoding="async"
+                    data-lightbox
+                    data-src="./assets/art/17-ART-Divine-Intervention.jpeg"
+                    data-title="Course 05 — Divine Intervention"
+                    data-kind="Promotional Course Artwork"
+                    data-meta="17-ART-Divine-Intervention.jpeg · 2720×1530 JPEG"
+                  >
+                </div>
+              </figure>
+
+              <div class="course-info-col">
+                <p class="course-desc">
+                  The route planner has officially given up. Race through the inferno, across the <strong>Moondust Area</strong> and into <strong>Vaporwave Heaven</strong>. Apparently the scenic route to victory involves leaving reality behind. Cross that finish line first.
+                </p>
+
+                <figure class="course-native-box">
+                  <div class="media-bar media-bar--compact">
+                    <span class="media-tag media-tag--native">Authentic 320×240 Capture</span>
+                    <button
+                      class="zoom-btn"
+                      type="button"
+                      data-lightbox
+                      data-pixel="true"
+                      data-src="./assets/screenshots/05-Divine-Intervention.png"
+                      data-title="Course 05 — Divine Intervention (Authentic Gameplay)"
+                      data-kind="Authentic 320×240 Capture (v5.19)"
+                      data-meta="05-Divine-Intervention.png · Native 320×240 PNG"
+                    >Inspect</button>
+                  </div>
+                  <div class="native-frame">
+                    <img
+                      src="./assets/screenshots/05-Divine-Intervention.png"
+                      alt="Authentic 320x240 v5.19 PlayStation gameplay screenshot of Divine Intervention"
+                      width="320"
+                      height="240"
+                      loading="lazy"
+                      decoding="async"
+                      class="pixel-art"
+                      data-lightbox
+                      data-pixel="true"
+                      data-src="./assets/screenshots/05-Divine-Intervention.png"
+                      data-title="Course 05 — Divine Intervention (Authentic Gameplay)"
+                      data-kind="Authentic 320×240 Capture (v5.19)"
+                      data-meta="05-Divine-Intervention.png · Native 320×240 PNG"
+                    >
+                  </div>
+                </figure>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <div class="checker-divider" aria-hidden="true"></div>
+
+    <!-- SECTION 4: AUTHENTIC 320x240 GALLERY -->
+    <section id="gallery" class="page-section" aria-labelledby="gallery-heading">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <div class="section-kicker">03 // REAL PLAYSTATION FOOTAGE</div>
+            <h2 id="gallery-heading" class="section-title">AUTHENTIC 320×240 CAPTURES</h2>
+            <p class="section-intro">
+              The original driver carousel, title screen and course selection from <code>v5.19</code>, captured at native <code>320×240</code> resolution.
+            </p>
+          </div>
+        </div>
+
+        <div class="capture-grid">
+          <figure class="capture-card" data-category="menu">
+            <button class="capture-trigger" type="button" data-lightbox data-pixel="true"
+              data-src="./assets/screenshots/06-Splash.png" data-title="Splash screen"
+              data-kind="Authentic 320×240 PlayStation capture (v5.19)"
+              data-meta="320×240 PNG">
+              <img src="./assets/screenshots/06-Splash.png" alt="Original HIT SPEED title screen with HIT X prompt" width="320" height="240" loading="lazy" decoding="async" class="pixel-art">
+            </button>
+            <figcaption>
+              <strong>Splash screen</strong>
+              <span>Native screen · 320×240</span>
+            </figcaption>
+          </figure>
+          <figure class="capture-card" data-category="showroom">
+            <button class="capture-trigger" type="button" data-lightbox data-pixel="true"
+              data-src="./assets/screenshots/00-Driver-Carousel.gif"
+              data-title="Choose your driver — Animated showroom"
+              data-kind="Authentic 320×240 PlayStation capture (v5.19)"
+              data-meta="320×240 GIF · 100 frames · 8 s loop">
+              <img src="./assets/screenshots/00-Driver-Carousel.gif" alt="Animated native PlayStation driver selection cycling through all four rotating vehicles" width="320" height="240" decoding="async" class="pixel-art">
+            </button>
+            <figcaption>
+              <strong>Choose your driver</strong>
+              <span>Animated showroom · 320×240</span>
+            </figcaption>
+          </figure>
+          <figure class="capture-card" data-category="menu">
+            <button class="capture-trigger" type="button" data-lightbox data-pixel="true"
+              data-src="./assets/screenshots/07-Course-Select.png" data-title="Choose your route"
+              data-kind="Authentic 320×240 PlayStation capture (v5.19)"
+              data-meta="320×240 PNG">
+              <img src="./assets/screenshots/07-Course-Select.png" alt="All five courses unlocked, Divine Intervention highlighted without launching a race" width="320" height="240" loading="lazy" decoding="async" class="pixel-art">
+            </button>
+            <figcaption>
+              <strong>Choose your route</strong>
+              <span>Native screen · 320×240</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <div class="checker-divider" aria-hidden="true"></div>
+
+    <!-- SECTION 5: HOW TO PLAY, CONTROLS & DOWNLOADS -->
+    <section id="play" class="page-section" aria-labelledby="play-heading">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="section-kicker">04 // PIT LANE</div>
+          <h2 id="play-heading" class="section-title">HOW TO PLAY, CONTROLS &amp; DOWNLOADS</h2>
+          <p class="section-intro">
+            Everything needed to jump onto the nine-car grid, verify the release, and read the full manual.
+          </p>
+        </div>
+
+        <div class="play-grid">
+          <!-- Controls Card -->
+          <article class="info-card">
+            <h3 class="info-card-title">Controls</h3>
+            <p class="info-card-lead">
+              Race against eight rivals across timed chases and the Stage 5 finish-line finale using standard PlayStation controls:
+            </p>
+            <dl class="controls-list">
+              <div class="control-row">
+                <dt><kbd>D-Pad</kbd> / <kbd>Left Analog</kbd></dt>
+                <dd>Steer</dd>
+              </div>
+              <div class="control-row">
+                <dt><kbd>Cross (✕)</kbd> / <kbd>Up</kbd></dt>
+                <dd>Throttle</dd>
+              </div>
+              <div class="control-row">
+                <dt><kbd>Square (□)</kbd> / <kbd>Down</kbd></dt>
+                <dd>Brake</dd>
+              </div>
+              <div class="control-row">
+                <dt><kbd>Circle (○)</kbd> / <kbd>R1</kbd></dt>
+                <dd>Use held item</dd>
+              </div>
+              <div class="control-row">
+                <dt><kbd>Select</kbd></dt>
+                <dd>Pause</dd>
+              </div>
+            </dl>
+            <p class="info-note">
+              Pick up arcade items, slipstream rivals to draft, hit boosts, and gather all nine <strong>OSCILLUNE</strong> letters to unlock the bonus trophy.
+            </p>
+          </article>
+
+          <!-- Download & Compatibility Card -->
+          <article class="info-card info-card--highlight">
+            <h3 class="info-card-title">Download &amp; Setup (v5.19)</h3>
+            <div class="download-actions">
+              <a class="btn btn--primary btn--block" href="https://github.com/OSCILLUNE/hit-speed/releases/download/v5.19/HIT.SPEED.chd">
+                <span class="btn-label">Download HIT.SPEED.chd</span>
+                <span class="btn-sub">59.34 MB · v5.19</span>
+              </a>
+              <div class="download-sub-links">
+                <a class="btn btn--cyan btn--sm" href="https://github.com/OSCILLUNE/hit-speed/blob/main/docs/USER-MANUAL.md" target="_blank" rel="noopener noreferrer">User Manual</a>
+                <a class="btn btn--steel btn--sm" href="https://github.com/OSCILLUNE/hit-speed/blob/main/DOWNLOADS.md" target="_blank" rel="noopener noreferrer">Checksums &amp; Bundle</a>
+              </div>
+            </div>
+
+            <ul class="setup-list">
+              <li><strong>EMUPLER 0.2.0:</strong> HIT SPEED is already included.</li>
+              <li><strong>Optional standalone CHD install:</strong> Copy <code>HIT.SPEED.chd</code> to <code>emupler/roms/psx/</code> (preserves existing saves).</li>
+              <li><strong>Emulator support:</strong> Requires a compatible multi-track CHD / CD-DA PlayStation emulator.</li>
+              <li><strong>Owner-reported setups:</strong> R36S and compatible ArkOS handhelds, plus iPhone/iPad via RetroArch (<code>PCSX ReARMed</code>).</li>
+            </ul>
+            <p class="info-note">
+              No untested universal emulator compatibility or stock-disc PlayStation hardware claims are made.
+            </p>
+          </article>
+
+          <!-- Licensing & Source Card -->
+          <article class="info-card">
+            <h3 class="info-card-title">Source &amp; ROM License</h3>
+            <ul class="setup-list">
+              <li>
+                The exact unmodified <code>HIT.SPEED.chd</code> image is provided for use with EMUPLER under the project ROM license — not as a blanket open-source assertion.
+              </li>
+              <li>
+                Game source code (<a href="https://github.com/OSCILLUNE/hit-speed/blob/main/src/game.c" target="_blank" rel="noopener noreferrer"><code>src/game.c</code></a>) is published for inspection; do not assume an independent identical rebuild.
+              </li>
+              <li>
+                Independent homebrew release by OSCILLUNE. Not affiliated with or endorsed by Sony or AKAI. No PlayStation BIOS or commercial ROMs are included.
+              </li>
+            </ul>
+
+            <div class="doc-link-list">
+              <a href="https://github.com/OSCILLUNE/hit-speed" target="_blank" rel="noopener noreferrer">GitHub Repository</a>
+              <a href="https://github.com/OSCILLUNE/hit-speed/blob/main/ROM-LICENSE.md" target="_blank" rel="noopener noreferrer">ROM-LICENSE.md</a>
+              <a href="https://github.com/OSCILLUNE/hit-speed/blob/main/LICENSING.md" target="_blank" rel="noopener noreferrer">LICENSING.md</a>
+              <a href="https://github.com/OSCILLUNE/hit-speed/blob/main/DOWNLOADS.md" target="_blank" rel="noopener noreferrer">DOWNLOADS.md</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="kerb-strip" aria-hidden="true"></div>
+    <div class="wrap footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo">OSCILLUNE // HIT SPEED <span class="version-pill">v5.19</span></div>
+        <p>
+          Free for all normal use — no popups, accounts, or donations required. Optional support helps fund future homebrew experiments.
+        </p>
+        <p class="footer-legal">
+          Independent PlayStation homebrew by OSCILLUNE. No Sony or AKAI endorsement. No BIOS files or commercial ROMs are included or distributed.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h4>HIT SPEED</h4>
+        <ul>
+          <li><a href="https://github.com/OSCILLUNE/hit-speed/releases/download/v5.19/HIT.SPEED.chd">Download CHD (59.34 MB)</a></li>
+          <li><a href="https://github.com/OSCILLUNE/hit-speed/blob/main/docs/USER-MANUAL.md" target="_blank" rel="noopener noreferrer">User Manual</a></li>
+          <li><a href="https://github.com/OSCILLUNE/hit-speed/blob/main/DOWNLOADS.md" target="_blank" rel="noopener noreferrer">Downloads &amp; Checksums</a></li>
+          <li><a href="https://github.com/OSCILLUNE/hit-speed" target="_blank" rel="noopener noreferrer">GitHub Repository</a></li>
+          <li><a href="https://github.com/OSCILLUNE/hit-speed/blob/main/ROM-LICENSE.md" target="_blank" rel="noopener noreferrer">ROM License</a></li>
+          <li><a href="https://github.com/OSCILLUNE/hit-speed/blob/main/LICENSING.md" target="_blank" rel="noopener noreferrer">Licensing</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>OSCILLUNE</h4>
+        <ul>
+          <li><a href="https://oscillune.github.io/" target="_blank" rel="noopener noreferrer">OSCILLUNE Studio</a></li>
+          <li><a href="https://www.youtube.com/@OSCILLUNE" target="_blank" rel="noopener noreferrer">YouTube (@OSCILLUNE)</a></li>
+          <li><a href="https://oscillune.github.io/ArpeggiGator/" target="_blank" rel="noopener noreferrer">ArpeggiGator</a></li>
+          <li><a href="https://oscillune.github.io/SampleTERM/" target="_blank" rel="noopener noreferrer">SampleTERM</a></li>
+          <li><a href="https://oscillune.github.io/emupler/" target="_blank" rel="noopener noreferrer">EMUPLER</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Optional Support</h4>
+        <ul>
+          <li><a href="https://ko-fi.com/oscillune" target="_blank" rel="noopener noreferrer">Ko-fi</a></li>
+          <li><a href="https://github.com/sponsors/OSCILLUNE" target="_blank" rel="noopener noreferrer">GitHub Sponsors</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Full-Image Lightbox Dialog -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-title" hidden>
+    <div class="lightbox-backdrop" data-lightbox-close></div>
+    <div class="lightbox-panel">
+      <div class="lightbox-header">
+        <div class="lightbox-meta-group">
+          <span id="lightbox-kind" class="media-tag"></span>
+          <h3 id="lightbox-title" class="lightbox-title"></h3>
+        </div>
+        <div class="lightbox-controls">
+          <button id="lightbox-scale-btn" class="lb-btn" type="button" hidden>1× Native (320×240)</button>
+          <button id="lightbox-prev" class="lb-btn" type="button" aria-label="Previous image">&larr; Prev</button>
+          <button id="lightbox-next" class="lb-btn" type="button" aria-label="Next image">Next &rarr;</button>
+          <button id="lightbox-close" class="lb-btn lb-btn--close" type="button" data-lightbox-close aria-label="Close image viewer">Close &times;</button>
+        </div>
+      </div>
+
+      <div class="lightbox-stage">
+        <img id="lightbox-img" src="" alt="">
+      </div>
+
+      <div class="lightbox-footer">
+        <span id="lightbox-meta"></span>
+        <a id="lightbox-raw" href="#" target="_blank" rel="noopener noreferrer">Open original file</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="./script.js" defer></script>
+</body>
+</html>
